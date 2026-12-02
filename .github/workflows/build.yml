@@ -14,9 +14,11 @@ on:
 permissions:
   contents: read
 
+# FIX: previously cancel-in-progress was true, which killed a running build
+# ("The operation was canceled") whenever a new run started on the same ref.
 concurrency:
-  group: gapira-classic-build-${{ github.ref }}
-  cancel-in-progress: true
+  group: gapira-classic-build-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -82,8 +84,7 @@ jobs:
           rustup target list --toolchain stable --installed
 
           # build_wallet_engine.sh runs inside TMessagesProj/jni/gram-wallet, whose rust-toolchain.toml pins the
-          # Rust version (log: "missing active toolchain 1.96.1 ... auto-installed" -> no Android targets -> exit 1).
-          # Install that exact toolchain WITH the ARM targets, reading the version from the repo so it stays in sync.
+          # Rust version. Install that exact toolchain WITH the ARM targets, reading the version from the repo.
           RUST_TOOLCHAIN_FILE="TMessagesProj/jni/gram-wallet/rust-toolchain.toml"
           test -f "$RUST_TOOLCHAIN_FILE"
           RUST_PIN="$(sed -n 's/^channel *= *"\(.*\)".*/\1/p' "$RUST_TOOLCHAIN_FILE" | head -n 1)"
@@ -138,8 +139,6 @@ jobs:
       - name: Prepare Signing Keystore (CI only, not committed)
         run: |
           set -euo pipefail
-          # Log: packageAfatDebug FAILED - KeytoolException: Failed to read key androidkey from store
-          # TMessagesProj/config/release.keystore: "Keystore was tampered with, or password was incorrect".
           # The debug signingConfig reads this keystore with RELEASE_* values from gradle.properties.
           KS="TMessagesProj/config/release.keystore"
           STORE_PW="$(sed -n 's/^RELEASE_STORE_PASSWORD=//p' gradle.properties | head -n 1)"
