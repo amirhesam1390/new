@@ -1,4 +1,4 @@
-name: Build Gapira Classic Android
+name: Build Gapram Classic Android
 
 on:
   push:
@@ -17,17 +17,17 @@ permissions:
 # FIX: previously cancel-in-progress was true, which killed a running build
 # ("The operation was canceled") whenever a new run started on the same ref.
 concurrency:
-  group: gapira-classic-build-${{ github.workflow }}-${{ github.ref }}
+  group: gapram-classic-build-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   build:
-    name: Build Gapira ARM32 + ARM64 APK
+    name: Build Gapram ARM32 + ARM64 APK
     runs-on: ubuntu-24.04
     timeout-minutes: 180
 
     steps:
-      - name: Checkout Gapira Classic
+      - name: Checkout Gapram Classic
         uses: actions/checkout@v4
         with:
           submodules: recursive
@@ -103,7 +103,7 @@ jobs:
           test -f TMessagesProj/build.gradle
           test -f TMessagesProj_App/build.gradle
           test -f TMessagesProj_Modules/media/core_settings.gradle
-          echo "Gapira Classic source verification passed."
+          echo "Gapram Classic source verification passed."
           git submodule status --recursive
 
       - name: Configure Gradle
@@ -125,9 +125,9 @@ jobs:
           path: |
             ~/.gradle/caches
             ~/.gradle/wrapper
-          key: gapira-classic-gradle-${{ runner.os }}-${{ hashFiles('**/*.gradle*', '**/gradle-wrapper.properties') }}
+          key: gapram-classic-gradle-${{ runner.os }}-${{ hashFiles('**/*.gradle*', '**/gradle-wrapper.properties') }}
           restore-keys: |
-            gapira-classic-gradle-${{ runner.os }}-
+            gapram-classic-gradle-${{ runner.os }}-
 
       - name: Check Build Environment
         run: |
@@ -156,12 +156,12 @@ jobs:
               -keystore "$KS" -storetype PKCS12 \
               -alias "$KEY_ALIAS" -keyalg RSA -keysize 2048 -validity 10000 \
               -storepass "$STORE_PW" -keypass "$KEY_PW" \
-              -dname "CN=Gapira Classic CI, O=Gapira, C=IR"
+              -dname "CN=Gapram Classic CI, O=Gapram, C=IR"
             keytool -list -keystore "$KS" -storepass "$STORE_PW" -alias "$KEY_ALIAS" >/dev/null
             echo "Temporary CI keystore created and verified."
           fi
 
-      - name: Build Gapira Classic APK
+      - name: Build Gapram Classic APK
         run: |
           ./gradlew \
             :TMessagesProj_App:assembleAfatDebug \
@@ -194,10 +194,10 @@ jobs:
           find . -type f -name "*.apk" -exec ls -lh {} \;
           find . -type f -name "*.apk" | grep -q .
 
-      - name: Upload Gapira Classic APK
+      - name: Upload Gapram Classic APK
         uses: actions/upload-artifact@v4
         with:
-          name: Gapira-Classic-Android-APK
+          name: Gapram-Classic-Android-APK
           path: "**/build/outputs/apk/**/*.apk"
           if-no-files-found: error
           retention-days: 14
@@ -205,5 +205,5 @@ jobs:
       - name: Build Report
         if: always()
         run: |
-          echo "Gapira Classic build finished."
+          echo "Gapram Classic build finished."
           df -h
