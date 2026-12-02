@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!--FORK CLIENT-->
-    <string name="AppNameFdroid">گپیرا</string>
+    <string name="AppNameFdroid">گپرام</string>
     <string name="GoToTags">چت‌های GoTo: %1$s</string>
     <string name="GoToNotFound">هیچ چت GoTo برای #%1$s (%2$s) یافت نشد</string>
     <string name="GoToAmbiguous">تگ #%1$s با چندین چت مطابقت دارد: %2$s</string>
@@ -86,7 +86,7 @@
     <string name="formatterDay12HSec">h:mm:ss a</string>
     <string name="CopyWithoutProtocol">کپی بدون پروتکل</string>
     <!--fork settings view-->
-    <string name="ForkSettingsTitle">تنظیمات گپیرا</string>
+    <string name="ForkSettingsTitle">تنظیمات گپرام</string>
     <string name="ForkCheckUpdate">بررسی به‌روزرسانی‌ها</string>
     <string name="InAppCamera">فعال کردن دوربین داخلی</string>
     <string name="InAppCameraInfo">در پیوست‌ها</string>
@@ -183,15 +183,15 @@
     <string name="LinkReplacementInvalid">عبارت نامعتبر</string>
     <string name="LinkReplacedOnPaste">پیوند جایگزین شد</string>
     <string name="ForkSettingsLock">قفل تنظیمات</string>
-    <string name="ForkSettingsLockInfo">برای باز کردن تنظیمات Fork Client از یک کد ۴ رقمی جداگانه استفاده می‌شود. این کد فقط از همین صفحهٔ تنظیمات محافظت می‌کند: پاک کردن داده‌های برنامه یا نصب نسخه‌ای دیگر آن را حذف می‌کند.</string>
-    <string name="ForkSettingsLockUnlockInfo">برای باز کردن تنظیمات Fork Client کد را وارد کنید.</string>
+    <string name="ForkSettingsLockInfo">برای باز کردن تنظیمات Gapram از یک کد ۴ رقمی جداگانه استفاده می‌شود. این کد فقط از همین صفحهٔ تنظیمات محافظت می‌کند: پاک کردن داده‌های برنامه یا نصب نسخه‌ای دیگر آن را حذف می‌کند.</string>
+    <string name="ForkSettingsLockUnlockInfo">برای باز کردن تنظیمات Gapram کد را وارد کنید.</string>
     <string name="ForkSettingsLockConfirmCurrentCodeInfo">برای تغییر یا حذف کد، کد فعلی را وارد کنید.</string>
     <string name="ForkSettingsLockConfirmCodeInfo">برای تأیید، کد را دوباره وارد کنید.</string>
     <string name="ForkSettingsLockCodesDoNotMatch">کدها یکسان نیستند. کد جدیدی وارد کنید.</string>
     <string name="ForkSettingsLockSetCode">تنظیم کد</string>
     <string name="ForkSettingsLockChangeCode">تغییر کد</string>
     <string name="ForkSettingsLockRemoveCode">حذف کد</string>
-    <string name="ForkSettingsLockRemoveCodeConfirm">تنظیمات Fork Client بدون کد باز خواهد شد.</string>
+    <string name="ForkSettingsLockRemoveCodeConfirm">تنظیمات Gapram بدون کد باز خواهد شد.</string>
     <!--chat view-->
     <string name="SendAsRoundVideo">ارسال به‌صورت ویدیوی دایره‌ای</string>
     <!--usernames-->
@@ -320,4 +320,16 @@
     <string name="QuickAttachNewestFirst">جدیدترین عکس‌ها در سمت چپ</string>
     <string name="QuickAttachNewestFirstInfo">اگر خاموش باشد، عکس‌های اخیر از قدیمی به جدید، از چپ به راست مرتب می‌شوند.</string>
     <string name="PhotoSent">عکس ارسال شد</string>
+    <string name="Page1Title">گپرام</string>
+    <string name="Page1Message">به **گپرام** خوش آمدید. با دوستان و اطرافیان خود ارتباط برقرار کنید.</string>
+    <string name="Page2Title">پیام‌رسانی سریع</string>
+    <string name="Page2Message">به‌راحتی پیام بفرستید و لحظه‌های خود را با دوستانتان به اشتراک بگذارید.</string>
+    <string name="Page3Title">اشتراک‌گذاری</string>
+    <string name="Page3Message">عکس‌ها، ویدیوها، فایل‌ها و پیام‌های خود را به اشتراک بگذارید.</string>
+    <string name="Page4Title">حریم خصوصی</string>
+    <string name="Page4Message">گفت‌وگوهای شما شایسته حفظ حریم خصوصی و محافظت هستند.</string>
+    <string name="Page5Title">امکانات قدرتمند</string>
+    <string name="Page5Message">از گروه‌ها، کانال‌ها، گفت‌وگوی صوتی و امکانات پیام‌رسانی استفاده کنید.</string>
+    <string name="Page6Title">ارتباط در همه‌جا</string>
+    <string name="Page6Message">از دستگاه‌های پشتیبانی‌شده به گفت‌وگوهای خود دسترسی داشته باشید.</string>
 </resources>

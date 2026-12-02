@@ -1,11 +1,11 @@
 ---
 name: classic-bump
-description: Port Forkgram Classic onto a NEW upstream Telegram minor version (e.g. 12.7 → 12.8) and the modern Forkgram release built on top of it — the rare "день X" task. Rebase the classic two-commit stack (umbrella + release commit) onto the new modern base, re-pin the design, revert the new redesign (e.g. the chat-header "islands"), re-shim the 12.1.1 UI against the new core until it builds, then device-verify. Use when the user says a new upstream/forkgram release is out and classic must follow ("вышел новый релиз… сделать classic", "обнови classic до 12.X", "день X").
+description: Port گپرام onto a NEW upstream Telegram minor version (e.g. 12.7 → 12.8) and the modern Forkgram release built on top of it — the rare "день X" task. Rebase the classic two-commit stack (umbrella + release commit) onto the new modern base, re-pin the design, revert the new redesign (e.g. the chat-header "islands"), re-shim the 12.1.1 UI against the new core until it builds, then device-verify. Use when the user says a new upstream/forkgram release is out and classic must follow ("вышел новый релиз… сделать classic", "обнови classic до 12.X", "день X").
 ---
 
-# Forkgram Classic — bump to a new upstream minor version
+# گپرام — bump to a new upstream minor version
 
-Forkgram Classic preserves the **pre-redesign (`9cbf03332` = 12.1.1) UI** on top of an ever-newer
+گپرام preserves the **pre-redesign (`9cbf03332` = 12.1.1) UI** on top of an ever-newer
 upstream Telegram core, shipped via F-Droid as `org.forkgram.classic`. Most weeks the work is one issue
 (`/classic-issue`). **This skill is the rare, heavy job**: upstream shipped a new *minor* version with a
 fresh redesign, the user already cut the modern Forkgram release on it, and classic must cross onto that

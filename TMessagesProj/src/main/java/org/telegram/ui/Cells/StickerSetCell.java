@@ -67,8 +67,8 @@ import java.util.ArrayList;
 import java.util.Locale;
 
 public class StickerSetCell extends FrameLayout {
-    private final static String LINK_PREFIX = "gapira.ir/addstickers/";
-    private final static String LINK_PREFIX_EMOJI = "gapira.ir/addemoji/";
+    private final static String LINK_PREFIX = "Gapram.ir/addstickers/";
+    private final static String LINK_PREFIX_EMOJI = "Gapram.ir/addemoji/";
 
     private final int option;
 

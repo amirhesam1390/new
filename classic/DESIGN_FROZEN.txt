@@ -1,4 +1,4 @@
-# Forkgram Classic — DESIGN_FROZEN list.
+# گپرام — DESIGN_FROZEN list.
 #
 # Paths here are design-pinned at the baseline commit (classic/BASELINE.txt).
 # `tools/classic/restore-frozen.sh` checks out every path that exists at the

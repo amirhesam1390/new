@@ -309,7 +309,7 @@ TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:14864: if (editing
 TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:14865: editingMessageObject.messageOwner.media.manual = false;
 TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:14873: final boolean manual = editingMessageObject != null && editingMessageObject.messageOwner != null && editingMessageObject.messageOwner.media != null && editingMessageObject.messageO
 TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:14896: if (currentEncryptedChat != null && getMessagesController().secretWebpagePreview == 0 || editingMessageObject != null && (!editingMessageObject.isWebpage() || editingMessageObject.
-TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:15151: if (result != null && result.messageOwner != null && result.messageOwner.media != null && result.messageOwner.media.webpage != null && result.messageOwner.media.webpage.attributes 
+TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:15151: if (result != null && result.messageOwner != null && result.messageOwner.media != null && result.messageOwner.media.webpage != null && result.messageOwner.media.webpage.attributes
 TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:15152: for (int i = 0; i < result.messageOwner.media.webpage.attributes.size(); ++i) {
 TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:15153: TLRPC.WebPageAttribute attr = result.messageOwner.media.webpage.attributes.get(i);
 TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:15156: final TLRPC.WebPage webpage = result.messageOwner.media.webpage;
@@ -717,7 +717,7 @@ TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:46061: } else if (
 TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:46091: if (!isThreadChat() && chatMode != MODE_SCHEDULED && primaryMessage != null && primaryMessage.hasReplies() && currentChat.megagroup && primaryMessage.canViewThread()) {
 TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:46096: if (selectedObject != null && selectedObject.messageOwner != null && selectedObject.messageOwner.action == null && currentChat != null && currentChat.forum && !isTopic && selectedO
 TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:46110: if (selectedObject != null && selectedObject.contentType == 0 && ((!TextUtils.isEmpty(selectedObject.getMessageTextToTranslate(groupedMessages, null)) && !selectedObject.isAnimated
-TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:46142: if (selectedObject != null && selectedObject.messageOwner != null && currentUser != null && !UserObject.isService(currentUser.id) && (selectedObject.messageOwner.action instanceof 
+TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:46142: if (selectedObject != null && selectedObject.messageOwner != null && currentUser != null && !UserObject.isService(currentUser.id) && (selectedObject.messageOwner.action instanceof
 TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:46171: if (selectedObject.messageOwner.action instanceof TLRPC.TL_messageActionPhoneCall) {
 TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:46192: if (!isThreadChat() && chatMode != MODE_SCHEDULED && currentChat != null && primaryMessage != null && (currentChat.has_link || primaryMessage.hasReplies()) && currentChat.megagroup
 TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:46207: if (selectedObject != null && selectedObject.messageOwner != null && selectedObject.messageOwner.action == null && currentChat != null && currentChat.forum && !isTopic && selectedO
@@ -1496,7 +1496,7 @@ TMessagesProj/src/main/java/org/telegram/ui/FilteredSearchView.java:521: if (mes
 TMessagesProj/src/main/java/org/telegram/ui/FilteredSearchView.java:522: user = MessagesController.getInstance(UserConfig.selectedAccount).getUser(messageObject.messageOwner.from_id.user_id);
 TMessagesProj/src/main/java/org/telegram/ui/FilteredSearchView.java:524: if (messageObject.messageOwner.from_id.chat_id != 0) {
 TMessagesProj/src/main/java/org/telegram/ui/FilteredSearchView.java:525: chatFrom = MessagesController.getInstance(UserConfig.selectedAccount).getChat(messageObject.messageOwner.peer_id.chat_id);
-TMessagesProj/src/main/java/org/telegram/ui/FilteredSearchView.java:528: chatFrom = messageObject.messageOwner.from_id.channel_id != 0 ? MessagesController.getInstance(UserConfig.selectedAccount).getChat(messageObject.messageOwner.peer_id.channel_id) : 
+TMessagesProj/src/main/java/org/telegram/ui/FilteredSearchView.java:528: chatFrom = messageObject.messageOwner.from_id.channel_id != 0 ? MessagesController.getInstance(UserConfig.selectedAccount).getChat(messageObject.messageOwner.peer_id.channel_id) :
 TMessagesProj/src/main/java/org/telegram/ui/FilteredSearchView.java:530: chatTo = messageObject.messageOwner.peer_id.channel_id != 0 ? MessagesController.getInstance(UserConfig.selectedAccount).getChat(messageObject.messageOwner.peer_id.channel_id) : nu
 TMessagesProj/src/main/java/org/telegram/ui/FilteredSearchView.java:532: chatTo = messageObject.messageOwner.peer_id.chat_id != 0 ? MessagesController.getInstance(UserConfig.selectedAccount).getChat(messageObject.messageOwner.peer_id.chat_id) : null;
 TMessagesProj/src/main/java/org/telegram/ui/FilteredSearchView.java:541: TLRPC.TL_forumTopic topic = MessagesController.getInstance(UserConfig.selectedAccount).getTopicsController().findTopic(chatTo.id, MessageObject.getTopicId(messageObject.currentAcco
@@ -2250,7 +2250,7 @@ TMessagesProj/src/main/java/org/telegram/ui/PhotoViewer.java:14424: message.date
 TMessagesProj/src/main/java/org/telegram/ui/PhotoViewer.java:14425: message.peer_id = messageObject.messageOwner.peer_id;
 TMessagesProj/src/main/java/org/telegram/ui/PhotoViewer.java:14426: message.out = messageObject.messageOwner.out;
 TMessagesProj/src/main/java/org/telegram/ui/PhotoViewer.java:14427: message.from_id = messageObject.messageOwner.from_id;
-TMessagesProj/src/main/java/org/telegram/ui/PhotoViewer.java:14669: final boolean noforwards = messageObject != null && (MessagesController.getInstance(currentAccount).isPeerNoForwards(messageObject.getDialogId()) || (messageObject.messageOwner != 
+TMessagesProj/src/main/java/org/telegram/ui/PhotoViewer.java:14669: final boolean noforwards = messageObject != null && (MessagesController.getInstance(currentAccount).isPeerNoForwards(messageObject.getDialogId()) || (messageObject.messageOwner !=
 TMessagesProj/src/main/java/org/telegram/ui/PhotoViewer.java:14671: if (messageObject.messageOwner != null && MessageObject.getMedia(messageObject.messageOwner) instanceof TLRPC.TL_messageMediaWebPage && MessageObject.getMedia(messageObject.message
 TMessagesProj/src/main/java/org/telegram/ui/PhotoViewer.java:14672: TLRPC.WebPage webPage = MessageObject.getMedia(messageObject.messageOwner).webpage;
 TMessagesProj/src/main/java/org/telegram/ui/PhotoViewer.java:14727: } else if (!messageObject.scheduled && !messageObject.isQuickReply() && !messageObject.isSponsored() && !(MessageObject.getMedia(messageObject.messageOwner) instanceof TLRPC.TL_mes
@@ -2486,7 +2486,7 @@ TMessagesProj/src/main/java/org/telegram/ui/ChannelAdminLogActivity.java:2353: I
 TMessagesProj/src/main/java/org/telegram/ui/ChannelAdminLogActivity.java:2407: getMessagesController().deleteParticipantFromChat(currentChat.id, getMessagesController().getInputPeer(selectedObject.messageOwner.from_id), false, false, () -> {
 TMessagesProj/src/main/java/org/telegram/ui/ChannelAdminLogActivity.java:2410: if (currentChat != null && selectedObject.messageOwner.from_id instanceof TLRPC.TL_peerUser && BulletinFactory.canShowBulletin(this)) {
 TMessagesProj/src/main/java/org/telegram/ui/ChannelAdminLogActivity.java:2411: TLRPC.User user = getMessagesController().getUser(selectedObject.messageOwner.from_id.user_id);
-TMessagesProj/src/main/java/org/telegram/ui/ChannelAdminLogActivity.java:2448: } else if ((!messageObject.isRoundVideo() || messageObject.isRoundVideo() && BuildVars.DEBUG_VERSION) && (messageObject.messageOwner.media instanceof TLRPC.TL_messageMediaPhoto || 
+TMessagesProj/src/main/java/org/telegram/ui/ChannelAdminLogActivity.java:2448: } else if ((!messageObject.isRoundVideo() || messageObject.isRoundVideo() && BuildVars.DEBUG_VERSION) && (messageObject.messageOwner.media instanceof TLRPC.TL_messageMediaPhoto ||
 TMessagesProj/src/main/java/org/telegram/ui/ChannelAdminLogActivity.java:2450: if (messageObject.messageOwner.attachPath != null && messageObject.messageOwner.attachPath.length() != 0) {
 TMessagesProj/src/main/java/org/telegram/ui/ChannelAdminLogActivity.java:2451: File f = new File(messageObject.messageOwner.attachPath);
 TMessagesProj/src/main/java/org/telegram/ui/ChannelAdminLogActivity.java:2457: File f = getFileLoader().getPathToMessage(messageObject.messageOwner);
@@ -3473,7 +3473,7 @@ TMessagesProj/src/main/java/org/telegram/messenger/MessagesController.java:63: i
 TMessagesProj/src/main/java/org/telegram/messenger/MessagesController.java:64: import org.telegram.messenger.voip.VoIPPreNotificationService;
 TMessagesProj/src/main/java/org/telegram/messenger/MessagesController.java:65: import org.telegram.messenger.voip.VoIPService;
 TMessagesProj/src/main/java/org/telegram/messenger/MessagesController.java:1360: } else if (ChatObject.isChannel(chat) && !chat.megagroup) {
-TMessagesProj/src/main/java/org/telegram/messenger/MessagesController.java:1815: premiumManageSubscriptionUrl = mainPreferences.getString("premiumManageSubscriptionUrl", ApplicationLoader.isStandaloneBuild() ? "https://gapira.ir/premiumbot?start=status" : "http
+TMessagesProj/src/main/java/org/telegram/messenger/MessagesController.java:1815: premiumManageSubscriptionUrl = mainPreferences.getString("premiumManageSubscriptionUrl", ApplicationLoader.isStandaloneBuild() ? "https://Gapram.ir/premiumbot?start=status" : "http
 TMessagesProj/src/main/java/org/telegram/messenger/MessagesController.java:6430: obj.messageOwner.send_state = MessageObject.MESSAGE_SEND_STATE_SENT;
 TMessagesProj/src/main/java/org/telegram/messenger/MessagesController.java:6453: org.telegram.messenger.forkgram.VoiceTimecodes.onMessageSent(currentAccount, (TLRPC.Message) args[2]);
 TMessagesProj/src/main/java/org/telegram/messenger/MessagesController.java:6460: existMessageObject.messageOwner.media = MessageObject.getMedia(message);
@@ -3515,7 +3515,7 @@ TMessagesProj/src/main/java/org/telegram/messenger/MessagesController.java:17705
 TMessagesProj/src/main/java/org/telegram/messenger/MessagesController.java:19886: getMessagesStorage().processEphemeralEditedMessages(ephemeralEdit.messages, () -> {
 TMessagesProj/src/main/java/org/telegram/messenger/MessagesController.java:21024: unreadReactions.put(messageObject.getId(), MessageObject.hasUnreadReactions(messageObject.messageOwner));
 TMessagesProj/src/main/java/org/telegram/messenger/MessagesController.java:21026: if (messageObject != null && messageObject.messageOwner instanceof TLRPC.TL_messageService && messageObject.messageOwner.action instanceof TLRPC.TL_messageActionConferenceCall && V
-TMessagesProj/src/main/java/org/telegram/messenger/MessagesController.java:21047: } else if (oldObject.getDialogId() == newMessage.getDialogId() && oldObject.messageOwner.action instanceof TLRPC.TL_messageActionPinMessage && oldObject.replyMessageObject != null 
+TMessagesProj/src/main/java/org/telegram/messenger/MessagesController.java:21047: } else if (oldObject.getDialogId() == newMessage.getDialogId() && oldObject.messageOwner.action instanceof TLRPC.TL_messageActionPinMessage && oldObject.replyMessageObject != null
 TMessagesProj/src/main/java/org/telegram/messenger/MessagesController.java:21649: forceChannel = ChatObject.isChannel(chat) && !chat.megagroup;
 TMessagesProj/src/main/java/org/telegram/messenger/MessagesController.java:22077: if (object != null && object.messageOwner.peer_id.channel_id == 0) {
 TMessagesProj/src/main/java/org/telegram/messenger/MessagesController.java:22080: if (object != null && object.messageOwner.random_id != 0) {
@@ -3708,7 +3708,7 @@ TMessagesProj/src/main/java/org/telegram/messenger/SendMessagesHelper.java:1839:
 TMessagesProj/src/main/java/org/telegram/messenger/SendMessagesHelper.java:1841: if (DialogObject.isEncryptedDialog(did) && messageObject.messageOwner.peer_id != null && (messageObject.messageOwner.media.photo instanceof TLRPC.TL_photo || messageObject.messageO
 TMessagesProj/src/main/java/org/telegram/messenger/SendMessagesHelper.java:1843: params.put("parentObject", "sent_" + messageObject.messageOwner.peer_id.channel_id + "_" + messageObject.getId() + "_" + messageObject.getDialogId() + "_" + messageObject.type + "_
 TMessagesProj/src/main/java/org/telegram/messenger/SendMessagesHelper.java:1845: if (messageObject.messageOwner.media.photo instanceof TLRPC.TL_photo) {
-TMessagesProj/src/main/java/org/telegram/messenger/SendMessagesHelper.java:1846: SendMessagesHelper.SendMessageParams fparams = SendMessagesHelper.SendMessageParams.of((TLRPC.TL_photo) messageObject.messageOwner.media.photo, null, did, emptyReplyMessageObject, 
+TMessagesProj/src/main/java/org/telegram/messenger/SendMessagesHelper.java:1846: SendMessagesHelper.SendMessageParams fparams = SendMessagesHelper.SendMessageParams.of((TLRPC.TL_photo) messageObject.messageOwner.media.photo, null, did, emptyReplyMessageObject,
 TMessagesProj/src/main/java/org/telegram/messenger/SendMessagesHelper.java:1852: } else if (messageObject.messageOwner.media.document instanceof TLRPC.TL_document) {
 TMessagesProj/src/main/java/org/telegram/messenger/SendMessagesHelper.java:1853: SendMessagesHelper.SendMessageParams fparams = SendMessagesHelper.SendMessageParams.of((TLRPC.TL_document) messageObject.messageOwner.media.document, null, messageObject.messageOwn
 TMessagesProj/src/main/java/org/telegram/messenger/SendMessagesHelper.java:1859: } else if (messageObject.messageOwner.media instanceof TLRPC.TL_messageMediaVenue || messageObject.messageOwner.media instanceof TLRPC.TL_messageMediaGeo) {
@@ -3872,9 +3872,9 @@ TMessagesProj/src/main/java/org/telegram/messenger/SendMessagesHelper.java:9238:
 TMessagesProj/src/main/java/org/telegram/messenger/SendMessagesHelper.java:10023: String originalPath = messageObject.messageOwner.attachPath;
 TMessagesProj/src/main/java/org/telegram/messenger/SendMessagesHelper.java:10047: document = (TLRPC.TL_document) messageObject.messageOwner.media.document;
 TMessagesProj/src/main/java/org/telegram/messenger/SendMessagesHelper.java:10096: accountInstance.getSendMessagesHelper().editMessage(editingMessageObject, null, null, documentFinal, messageObject.messageOwner.attachPath, null, params, false, false, parentFinal)
-TMessagesProj/src/main/java/org/telegram/messenger/SendMessagesHelper.java:10098: SendMessageParams sendMessageParams = SendMessageParams.of(documentFinal, null, messageObject.messageOwner.attachPath, dialogId, replyToMsg, replyToTopMsg, captionFinal, entities, 
+TMessagesProj/src/main/java/org/telegram/messenger/SendMessagesHelper.java:10098: SendMessageParams sendMessageParams = SendMessageParams.of(documentFinal, null, messageObject.messageOwner.attachPath, dialogId, replyToMsg, replyToTopMsg, captionFinal, entities,
 TMessagesProj/src/main/java/org/telegram/messenger/SendMessagesHelper.java:11728: org.telegram.messenger.MessagesController.getGlobalMainSettings().getBoolean("photoHasSticker", true)
-TMessagesProj/src/main/java/org/telegram/messenger/SendMessagesHelper.java:12443: SendMessageParams params = of(null, null, null, null, null, null, null, null, null, null, retryMessageObject.getDialogId(), retryMessageObject.messageOwner.attachPath, null, null, 
+TMessagesProj/src/main/java/org/telegram/messenger/SendMessagesHelper.java:12443: SendMessageParams params = of(null, null, null, null, null, null, null, null, null, null, retryMessageObject.getDialogId(), retryMessageObject.messageOwner.attachPath, null, null,
 TMessagesProj/src/main/java/org/telegram/messenger/SendMessagesHelper.java:12444: if (retryMessageObject.messageOwner != null) {
 TMessagesProj/src/main/java/org/telegram/messenger/SendMessagesHelper.java:12445: if (retryMessageObject.messageOwner.quick_reply_shortcut instanceof TLRPC.TL_inputQuickReplyShortcut) {
 TMessagesProj/src/main/java/org/telegram/messenger/SendMessagesHelper.java:12446: params.quick_reply_shortcut = ((TLRPC.TL_inputQuickReplyShortcut) retryMessageObject.messageOwner.quick_reply_shortcut).shortcut;
@@ -3919,7 +3919,7 @@ TMessagesProj/src/main/java/org/telegram/messenger/MessageObject.java:55: import
 TMessagesProj/src/main/java/org/telegram/messenger/MessageObject.java:56: import org.telegram.messenger.utils.tlutils.TLKeyboardHelper;
 TMessagesProj/src/main/java/org/telegram/messenger/MessageObject.java:57: import org.telegram.messenger.utils.tlutils.TlUtils;
 TMessagesProj/src/main/java/org/telegram/messenger/MessageObject.java:705: ) && !sendPreview && !isRepostPreview && !isOutOwner() && messageOwner.send_state == MessageObject.MESSAGE_SEND_STATE_SENT;
-TMessagesProj/src/main/java/org/telegram/messenger/MessageObject.java:817: return !(replyMessageObject != null && replyMessageObject.messageOwner instanceof TLRPC.TL_messageEmpty) && messageOwner.reply_to != null && messageOwner.reply_to.story_id != 0 && 
+TMessagesProj/src/main/java/org/telegram/messenger/MessageObject.java:817: return !(replyMessageObject != null && replyMessageObject.messageOwner instanceof TLRPC.TL_messageEmpty) && messageOwner.reply_to != null && messageOwner.reply_to.story_id != 0 &&
 TMessagesProj/src/main/java/org/telegram/messenger/MessageObject.java:1359: messageObject.messageOwner.fwd_from != null && messageObject.messageOwner.fwd_from.saved_from_peer != null ||
 TMessagesProj/src/main/java/org/telegram/messenger/MessageObject.java:1360: messageObject.messageOwner.from_id instanceof TLRPC.TL_peerUser && (messageObject.messageOwner.peer_id.channel_id != 0 || messageObject.messageOwner.peer_id.chat_id != 0 ||
 TMessagesProj/src/main/java/org/telegram/messenger/MessageObject.java:1361: getMedia(messageObject.messageOwner) instanceof TLRPC.TL_messageMediaGame || getMedia(messageObject.messageOwner) instanceof TLRPC.TL_messageMediaInvoice)
@@ -3970,7 +3970,7 @@ TMessagesProj/src/main/java/org/telegram/messenger/MessageObject.java:9273: int 
 TMessagesProj/src/main/java/org/telegram/messenger/MessageObject.java:9702: if (ChatObject.isChannel(chat) && chat.megagroup || messageOwner.peer_id != null && messageOwner.peer_id.chat_id != 0) {
 TMessagesProj/src/main/java/org/telegram/messenger/MessageObject.java:9706: return chat != null && chat.megagroup;
 TMessagesProj/src/main/java/org/telegram/messenger/MessageObject.java:9904: return messageOwner.from_id instanceof TLRPC.TL_peerChannel && ChatObject.isChannel(chat) && chat.megagroup;
-TMessagesProj/src/main/java/org/telegram/messenger/MessageObject.java:11611: return !(replyMessageObject != null && replyMessageObject.messageOwner instanceof TLRPC.TL_messageEmpty) && messageOwner.reply_to != null && (messageOwner.reply_to.reply_to_msg_id 
+TMessagesProj/src/main/java/org/telegram/messenger/MessageObject.java:11611: return !(replyMessageObject != null && replyMessageObject.messageOwner instanceof TLRPC.TL_messageEmpty) && messageOwner.reply_to != null && (messageOwner.reply_to.reply_to_msg_id
 TMessagesProj/src/main/java/org/telegram/messenger/MessageObject.java:11646: return hasReplies() || replyMessageObject != null && replyMessageObject.messageOwner.replies != null || getReplyTopMsgId() != 0;
 TMessagesProj/src/main/java/org/telegram/messenger/MessageObject.java:11705: if (ChatObject.isChannel(chat) && !chat.megagroup && (chat.creator || chat.admin_rights != null && chat.admin_rights.edit_messages)) {
 TMessagesProj/src/main/java/org/telegram/messenger/MessageObject.java:11708: if (message.out && chat != null && chat.megagroup && (chat.creator || chat.admin_rights != null && chat.admin_rights.pin_messages || chat.default_banned_rights != null && !chat.def
@@ -4067,7 +4067,7 @@ TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java:
 TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java:1039: final TLRPC.TL_messageActionConferenceCall action = (TLRPC.TL_messageActionConferenceCall) messageObject.messageOwner.action;
 TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java:1059: } else if (messageObject.messageOwner.peer_id.channel_id != 0) {
 TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java:1060: did = -messageObject.messageOwner.peer_id.channel_id;
-TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java:1100: if (messageObject != null && messageObject.messageOwner != null&& !messageObject.isOutOwner() && messageObject.messageOwner.action instanceof TLRPC.TL_messageActionConferenceCall) 
+TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java:1100: if (messageObject != null && messageObject.messageOwner != null&& !messageObject.isOutOwner() && messageObject.messageOwner.action instanceof TLRPC.TL_messageActionConferenceCall)
 TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java:1101: final TLRPC.TL_messageActionConferenceCall action = (TLRPC.TL_messageActionConferenceCall) messageObject.messageOwner.action;
 TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java:1102: if (!action.active && !action.missed && (getConnectionsManager().getCurrentTime() - messageObject.messageOwner.date) < getMessagesController().callRingTimeout / 1000L) {
 TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java:1144: if (messageObject.messageOwner != null && (messageObject.isImportedForward() ||
@@ -4596,7 +4596,7 @@ TMessagesProj/src/main/java/org/telegram/messenger/TranslateController.java:673:
 TMessagesProj/src/main/java/org/telegram/messenger/TranslateController.java:674: finalMessageObject.messageOwner.translatedSummaryText = text;
 TMessagesProj/src/main/java/org/telegram/messenger/TranslateController.java:676: finalMessageObject.messageOwner.summarizedOpen = false;
 TMessagesProj/src/main/java/org/telegram/messenger/TranslateController.java:679: getMessagesStorage().updateMessageCustomParams(dialogId, finalMessageObject.messageOwner);
-TMessagesProj/src/main/java/org/telegram/messenger/TranslateController.java:684: (finalMessageObject.messageOwner.voiceTranscriptionOpen && finalMessageObject.messageOwner.voiceTranscriptionFinal ? finalMessageObject.messageOwner.translatedVoiceTranscription : 
+TMessagesProj/src/main/java/org/telegram/messenger/TranslateController.java:684: (finalMessageObject.messageOwner.voiceTranscriptionOpen && finalMessageObject.messageOwner.voiceTranscriptionFinal ? finalMessageObject.messageOwner.translatedVoiceTranscription :
 TMessagesProj/src/main/java/org/telegram/messenger/TranslateController.java:685: finalMessageObject.messageOwner.translatedPoll == null ||
 TMessagesProj/src/main/java/org/telegram/messenger/TranslateController.java:686: finalMessageObject.messageOwner.translatedPoll != null && !PollText.isFullyTranslated(finalMessageObject, finalMessageObject.messageOwner.translatedPoll) ||
 TMessagesProj/src/main/java/org/telegram/messenger/TranslateController.java:687: !language.equals(finalMessageObject.messageOwner.translatedToLanguage)
@@ -4650,7 +4650,7 @@ TMessagesProj/src/main/java/org/telegram/messenger/TranslateController.java:2043
 TMessagesProj/src/main/java/org/telegram/messenger/TranslateController.java:2052: if (messageObject != null && messageObject.messageOwner != null && messageObject.messageOwner.originalLanguage != null) {
 TMessagesProj/src/main/java/org/telegram/messenger/TranslateController.java:2053: detectedLanguage = messageObject.messageOwner.originalLanguage;
 TMessagesProj/src/main/java/org/telegram/messenger/TranslateController.java:2055: return messageObject != null && messageObject.messageOwner != null && !TextUtils.isEmpty(messageObject.messageOwner.message) && (
-TMessagesProj/src/main/java/org/telegram/messenger/TranslateController.java:2056: detectedLanguage == null && messageObject.messageOwner.translatedText != null && TextUtils.equals(messageObject.messageOwner.translatedToLanguage, TranslateAlert2.getToLanguage()) 
+TMessagesProj/src/main/java/org/telegram/messenger/TranslateController.java:2056: detectedLanguage == null && messageObject.messageOwner.translatedText != null && TextUtils.equals(messageObject.messageOwner.translatedToLanguage, TranslateAlert2.getToLanguage())
 TMessagesProj/src/main/java/org/telegram/messenger/TranslateController.java:2057: detectedLanguage != null && !isLanguageRestricted(messageObject.messageOwner.originalLanguage)
 TMessagesProj/src/main/java/org/telegram/messenger/TranslateController.java:2062: if (messageObject == null || messageObject.messageOwner == null) {
 TMessagesProj/src/main/java/org/telegram/messenger/TranslateController.java:2070: if (messageObject.messageOwner.translatedText != null && TextUtils.equals(messageObject.messageOwner.translatedToLanguage, toLang)) {
@@ -6838,7 +6838,7 @@ TMessagesProj/src/main/java/org/telegram/ui/Components/TranscribeButton.java:39:
 TMessagesProj/src/main/java/org/telegram/ui/Components/TranscribeButton.java:40: import org.telegram.messenger.R;
 TMessagesProj/src/main/java/org/telegram/ui/Components/TranscribeButton.java:41: import org.telegram.messenger.UserConfig;
 TMessagesProj/src/main/java/org/telegram/ui/Components/TranscribeButton.java:42: import org.telegram.messenger.Utilities;
-TMessagesProj/src/main/java/org/telegram/ui/Components/TranscribeButton.java:117: premium = parent.getMessageObject() != null && (UserConfig.getInstance(parent.getMessageObject().currentAccount).isPremium() || org.telegram.messenger.CloudflareSTT.isConfigured() 
+TMessagesProj/src/main/java/org/telegram/ui/Components/TranscribeButton.java:117: premium = parent.getMessageObject() != null && (UserConfig.getInstance(parent.getMessageObject().currentAccount).isPremium() || org.telegram.messenger.CloudflareSTT.isConfigured()
 TMessagesProj/src/main/java/org/telegram/ui/Components/TranscribeButton.java:648: private static HashMap<Integer, org.telegram.messenger.forkgram.TranscriptionCancellable> offlineTranscribeOperations;
 TMessagesProj/src/main/java/org/telegram/ui/Components/TranscribeButton.java:674: (transcribeOperationsById != null && messageObject != null && messageObject.messageOwner != null && transcribeOperationsById.containsKey(messageObject.messageOwner.voiceTranscripti
 TMessagesProj/src/main/java/org/telegram/ui/Components/TranscribeButton.java:683: if (messageObject == null || messageObject.messageOwner == null || !messageObject.isSent()) {
@@ -10713,7 +10713,7 @@ TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java:19489: if
 TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java:19490: TLRPC.TodoItem task = MessageObject.findTodoItem(messageObject.replyMessageObject, messageObject.messageOwner.reply_to.todo_item_id);
 TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java:19511: } else if (messageObject.messageOwner.reply_to != null && (messageObject.messageOwner.reply_to.poll_option != null) && messageObject.replyMessageObject != null && MessageObject.get
 TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java:19512: TLRPC.PollAnswer task = MessageObject.findPollItem(messageObject.replyMessageObject, messageObject.messageOwner.reply_to.poll_option);
-TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java:19533: } else if (hasReplyQuote || messageObject.messageOwner.reply_to != null && messageObject.messageOwner.reply_to.quote_text != null && messageObject.messageOwner.reply_to.reply_from 
+TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java:19533: } else if (hasReplyQuote || messageObject.messageOwner.reply_to != null && messageObject.messageOwner.reply_to.quote_text != null && messageObject.messageOwner.reply_to.reply_from
 TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java:19534: String mess = messageObject.messageOwner.reply_to.quote_text;
 TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java:19538: if (messageObject.messageOwner.reply_to.quote_entities != null) {
 TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java:19539: stringFinalText = MessageObject.replaceAnimatedEmoji(stringFinalText, messageObject.messageOwner.reply_to.quote_entities, textPaint.getFontMetricsInt(), true);
@@ -10742,7 +10742,7 @@ TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java:19607: if
 TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java:19608: currentForwardName = messageObject.messageOwner.fwd_from.from_name;
 TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java:19641: if (currentForwardName == null || messageObject.messageOwner.fwd_from.from_id != null) {
 TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java:19645: forwardNameCenterX = (int) Math.ceil(Theme.chat_replyNamePaint.measureText(ellipsizedText, 0, ellipsizedText.length())) / 2;
-TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java:19764: if (!(messageObject.replyMessageObject != null && (messageObject.replyMessageObject.messageOwner instanceof TLRPC.TL_messageEmpty ||  messageObject.replyMessageObject.messageOwner 
+TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java:19764: if (!(messageObject.replyMessageObject != null && (messageObject.replyMessageObject.messageOwner instanceof TLRPC.TL_messageEmpty ||  messageObject.replyMessageObject.messageOwner
 TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java:19821: if (currentMessageObject.forceAvatar || currentMessageObject.getDialogId() == UserObject.VERIFY && currentMessageObject.messageOwner != null && currentMessageObject.messageOwner.fw
 TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java:19834: final boolean forwardedFromSelfViaBot = currentMessageObject.messageOwner != null
 TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java:19835: && currentMessageObject.messageOwner.fwd_from != null
@@ -15071,33 +15071,33 @@ TMessagesProj_App/src/main/java/org/telegram/ui/Components/UpdateAppAlertDialog.
 TMessagesProj_App/src/main/java/org/telegram/ui/Components/UpdateAppAlertDialog.java:33: import org.telegram.messenger.SvgHelper;
 
 REMAINING FORKGRAM REFERENCES
-README.md:1: # Forkgram Classic
+README.md:1: # گپرام
 README.md:3: [<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png" alt="Get it on F-Droid" height="80">](https://f-droid.org/packages/org.forkgram.classic/)
-README.md:7: As mainstream messengers drift toward translucent, glassy and ever-more-animated UIs, Forkgram Classic freezes the familiar Telegram design in place and keeps it that way.
+README.md:7: As mainstream messengers drift toward translucent, glassy and ever-more-animated UIs, گپرام freezes the familiar Telegram design in place and keeps it that way.
 README.md:9: It is based on [Forkgram](https://github.com/Forkgram/TelegramAndroid) and inherits its quality-of-life tweaks.
-README.md:13: Forkgram Classic adds no telemetry, no analytics, no crash-reporting, and no third-party network endpoints on top of upstream Telegram for Android. All traffic goes only to Telegra
+README.md:13: گپرام adds no telemetry, no analytics, no crash-reporting, and no third-party network endpoints on top of upstream Telegram for Android. All traffic goes only to Telegra
 BUILDING.md:9: - `git clone --recursive https://github.com/forkgram/TelegramAndroid.git`
-classic/DESIGN_FROZEN.txt:1: # Forkgram Classic — DESIGN_FROZEN list.
-classic/FDROID_RELEASE_CHECKLIST.md:1: # F-Droid release checklist — Forkgram Classic
-classic/FDROID_RELEASE_CHECKLIST.md:3: > **Deployment model (2026-05-28).** Forkgram Classic is a **separate app** —
-classic/FDROID_RELEASE_CHECKLIST.md:4: > `applicationId = org.forkgram.classic`, display name "Forkgram Classic" — installed
+classic/DESIGN_FROZEN.txt:1: # گپرام — DESIGN_FROZEN list.
+classic/FDROID_RELEASE_CHECKLIST.md:1: # F-Droid release checklist — گپرام
+classic/FDROID_RELEASE_CHECKLIST.md:3: > **Deployment model (2026-05-28).** گپرام is a **separate app** —
+classic/FDROID_RELEASE_CHECKLIST.md:4: > `applicationId = org.forkgram.classic`, display name "گپرام" — installed
 classic/FDROID_RELEASE_CHECKLIST.md:5: > **alongside** regular Forkgram, not replacing it, and published to the official F-Droid
 classic/FDROID_RELEASE_CHECKLIST.md:7: > `org.forkgram.messenger`.
 classic/FDROID_RELEASE_CHECKLIST.md:9: > Little extra infrastructure is needed: the original Forkgram has built on F-Droid for
 classic/FDROID_RELEASE_CHECKLIST.md:35: - Recipe assembled at `classic/fdroiddata/org.forkgram.classic.yml`, modeled on the **live**
 classic/FDROID_RELEASE_CHECKLIST.md:36: `org.forkgram.messenger` entry rather than the stale `metadata/_/` fragments (r21e ndk, simple
-classic/FDROID_RELEASE_CHECKLIST.md:40: - Submitted as **MR !39243** ("New App: Forkgram Classic"), CI passed, author info added on
+classic/FDROID_RELEASE_CHECKLIST.md:40: - Submitted as **MR !39243** ("New App: گپرام"), CI passed, author info added on
 classic/FDROID_RELEASE_CHECKLIST.md:46: `https://f-droid.org/app/org.forkgram.classic`.
-classic/POLL_V2_PORT.md:4: > Forkgram Classic whose goal was porting a new upstream feature **into** the classic UI
-classic/ALWAYS_MERGE.txt:1: # Forkgram Classic — ALWAYS_MERGE list.
-classic/BASELINE.txt:1: # Forkgram Classic — baseline commit for the design pin.
-classic/MODERN_UI_CUTS.md:184: `UserConfig.mainTabsHiddenFork`, the dropped update-check-interval row, and the "Forkgram Classic"
+classic/POLL_V2_PORT.md:4: > گپرام whose goal was porting a new upstream feature **into** the classic UI
+classic/ALWAYS_MERGE.txt:1: # گپرام — ALWAYS_MERGE list.
+classic/BASELINE.txt:1: # گپرام — baseline commit for the design pin.
+classic/MODERN_UI_CUTS.md:184: `UserConfig.mainTabsHiddenFork`, the dropped update-check-interval row, and the "گپرام"
 classic/MODERN_UI_CUTS.md:302: new redesign to undo. Beware the naive commit count: forkgram force-pushes `dev`, so the range reads
 classic/MODERN_UI_CUTS.md:366: > `classic/fdroiddata/org.forkgram.classic.yml` in this repo is a **stale
 classic/MODERN_UI_CUTS.md:368: > copy; the real recipe (`fdroiddata/metadata/org.forkgram.classic.yml`,
-classic/MODERN_UI_CUTS.md:636: classic overrides to "Forkgram Classic".
+classic/MODERN_UI_CUTS.md:636: classic overrides to "گپرام".
 classic/MODERN_UI_CUTS.md:660: `org.forkgram.messenger`'s 12.10.4 entry:
-classic/PHASE2_BACKLOG.md:1: # Forkgram Classic — Phase 2 backlog: un-ported Forkgram UI features
+classic/PHASE2_BACKLOG.md:1: # گپرام — Phase 2 backlog: un-ported Forkgram UI features
 classic/PHASE2_BACKLOG.md:8: entire Forkgram patch set, so any Forkgram modification that lived *inside* a frozen UI file was
 classic/PHASE2_BACKLOG.md:9: discarded — "no Forkgram features at this stage, design only". Phase 2 ports them back by hand. The
 classic/PHASE2_BACKLOG.md:10: ~95% of Forkgram patches that live outside the frozen files (`messenger/**`, controllers, DB, push,
@@ -15111,7 +15111,7 @@ classic/PHASE2_BACKLOG.md:201: Forkgram patches layered on them are missing:
 classic/PHASE2_BACKLOG.md:239: ## Files with **no** Forkgram delta (nothing lost)
 classic/PHASE2_BACKLOG.md:243: `DrawerLayoutContainer.java` and the remaining Drawer cells — Forkgram never modified these, so
 classic/PHASE2_BACKLOG.md:261: to the invisible `MainTabsActivity` while the dialogs title stayed stuck on the custom "Forkgram
-classic/PLAN.md:1: # Forkgram Classic — plan for preserving the old design
+classic/PLAN.md:1: # گپرام — plan for preserving the old design
 classic/PLAN.md:12: **Keep:** that design; all Forkgram patches; fresh protocol, TL schema, native
 classic/PLAN.md:68: Roughly 95% of the ~250 Forkgram patches in `dev` are design-neutral (inactive-
 classic/PLAN.md:101: carries a `forkgram-classic:` comment naming the upstream call site it serves,
@@ -15120,30 +15120,30 @@ classic/PLAN.md:176: 3. Rebase the Forkgram patches onto the refreshed `classic`
 TMessagesProj_App/build.gradle:54: defaultConfig.applicationId = "org.forkgram.classic"
 TMessagesProj_App/build.gradle:85: defaultConfig.applicationId = "org.forkgram.classic"
 TMessagesProj_App/build.gradle:260: applicationId "org.forkgram.classic.test"
-.claude/skills/classic-issues/SKILL.md:3: description: Batch-resolve the open Forkgram Classic GitHub issues — fetch the open issues, build a worklist (skipping ones already fixed or non-actionable), and dispatch ONE agent
-.claude/skills/classic-issues/SKILL.md:6: # Forkgram Classic — sweep the open issues (one agent per issue)
+.claude/skills/classic-issues/SKILL.md:3: description: Batch-resolve the open گپرام GitHub issues — fetch the open issues, build a worklist (skipping ones already fixed or non-actionable), and dispatch ONE agent
+.claude/skills/classic-issues/SKILL.md:6: # گپرام — sweep the open issues (one agent per issue)
 .claude/skills/classic-issues/SKILL.md:20: cd /home/h/src/forkgram-classic
 .claude/skills/classic-issues/SKILL.md:29: gh issue list -R forkgram/forkgram-classic --state open --json number,title \
 .claude/skills/classic-issues/SKILL.md:37: closing is outward-facing, only do it if they ask: `gh issue close <N> -R forkgram/forkgram-classic`).
-.claude/skills/classic-issues/SKILL.md:48: > Resolve Forkgram Classic GitHub issue **#N**: "<title>".
+.claude/skills/classic-issues/SKILL.md:48: > Resolve گپرام GitHub issue **#N**: "<title>".
 .claude/skills/classic-issues/SKILL.md:50: > Work on branch `classic` in `/home/h/src/forkgram-classic`. **Read `.claude/skills/classic-issue/SKILL.md`
-.claude/skills/classic-label/SKILL.md:3: description: Label open Forkgram Classic GitHub issues with the release version that ships their fix (e.g. "12.7.9"). Use after a release, for retro audits ("which release fixed #N
-.claude/skills/classic-label/SKILL.md:6: # Forkgram Classic — version-label released issues
+.claude/skills/classic-label/SKILL.md:3: description: Label open گپرام GitHub issues with the release version that ships their fix (e.g. "12.7.9"). Use after a release, for retro audits ("which release fixed #N
+.claude/skills/classic-label/SKILL.md:6: # گپرام — version-label released issues
 .claude/skills/classic-label/SKILL.md:20: `gh` write operations on `forkgram/*` need the **23rd** account — the default `superheher`
 .claude/skills/classic-label/SKILL.md:33: gh label create "$ver" -R forkgram/forkgram-classic --color 1d76db --description "Fixed in $ver (F-Droid)" 2>/dev/null || true
 .claude/skills/classic-label/SKILL.md:35: state=$(gh issue view "$n" -R forkgram/forkgram-classic --json state --jq .state 2>/dev/null)
 .claude/skills/classic-label/SKILL.md:36: [ "$state" = "OPEN" ] && gh issue edit "$n" -R forkgram/forkgram-classic --add-label "$ver"
 .claude/skills/classic-label/SKILL.md:46: cd /home/h/src/forkgram-classic
 .claude/skills/classic-label/SKILL.md:50: gh issue list -R forkgram/forkgram-classic --state open --json number --jq '.[].number' | while read -r n; do
-.claude/skills/classic-release/SKILL.md:3: description: Cut a new Forkgram Classic release — replace the "Updated version to <name>." release commit with a fresh one carrying the new version, force-push the classic branch, 
-.claude/skills/classic-release/SKILL.md:6: # Forkgram Classic — release
+.claude/skills/classic-release/SKILL.md:3: description: Cut a new گپرام release — replace the "Updated version to <name>." release commit with a fresh one carrying the new version, force-push the classic branch,
+.claude/skills/classic-release/SKILL.md:6: # گپرام — release
 .claude/skills/classic-release/SKILL.md:9: `[classic] Added classic design preservation to Forkgram.` umbrella commit, and `Updated version to <APP_VERSION_NAME>.` at
 .claude/skills/classic-release/SKILL.md:28: cd /home/h/src/forkgram-classic
 .claude/skills/classic-release/SKILL.md:34: python3 ~/kit/projects/forkgram-classic/check_convention.py --repo .
 .claude/skills/classic-release/SKILL.md:76: - `origin` = `git@github-23rd:forkgram/forkgram-classic.git` (SSH alias `github-23rd` → pushes as `23rd`,
-.claude/skills/classic-bump/SKILL.md:3: description: Port Forkgram Classic onto a NEW upstream Telegram minor version (e.g. 12.7 → 12.8) and the modern Forkgram release built on top of it — the rare "день X" task. Rebase
-.claude/skills/classic-bump/SKILL.md:6: # Forkgram Classic — bump to a new upstream minor version
-.claude/skills/classic-bump/SKILL.md:8: Forkgram Classic preserves the **pre-redesign (`9cbf03332` = 12.1.1) UI** on top of an ever-newer
+.claude/skills/classic-bump/SKILL.md:3: description: Port گپرام onto a NEW upstream Telegram minor version (e.g. 12.7 → 12.8) and the modern Forkgram release built on top of it — the rare "день X" task. Rebase
+.claude/skills/classic-bump/SKILL.md:6: # گپرام — bump to a new upstream minor version
+.claude/skills/classic-bump/SKILL.md:8: گپرام preserves the **pre-redesign (`9cbf03332` = 12.1.1) UI** on top of an ever-newer
 .claude/skills/classic-bump/SKILL.md:9: upstream Telegram core, shipped via F-Droid as `org.forkgram.classic`. Most weeks the work is one issue
 .claude/skills/classic-bump/SKILL.md:11: fresh redesign, the user already cut the modern Forkgram release on it, and classic must cross onto that
 .claude/skills/classic-bump/SKILL.md:32: cd /home/h/src/forkgram-classic
@@ -15154,14 +15154,14 @@ TMessagesProj_App/build.gradle:260: applicationId "org.forkgram.classic.test"
 .claude/skills/classic-bump/SKILL.md:123: adb -s "$DEV" shell am force-stop org.forkgram.classic
 .claude/skills/classic-bump/SKILL.md:124: adb -s "$DEV" shell monkey -p org.forkgram.classic -c android.intent.category.LAUNCHER 1
 .claude/skills/classic-bump/SKILL.md:132: try); a modern test app may co-reside — confirm `org.forkgram.classic` is foreground; screenshots are
-.claude/skills/classic-fold/SKILL.md:6: # Forkgram Classic — fold everything into the single [classic] commit
+.claude/skills/classic-fold/SKILL.md:6: # گپرام — fold everything into the single [classic] commit
 .claude/skills/classic-fold/SKILL.md:10: 1. `[classic] Added classic design preservation to Forkgram.` — the **only** `[classic]` commit;
 .claude/skills/classic-fold/SKILL.md:21: cd /home/h/src/forkgram-classic
 .claude/skills/classic-fold/SKILL.md:32: UMB_SUBJECT='[classic] Added classic design preservation to Forkgram.'
 .claude/skills/classic-fold/SKILL.md:75: python3 ~/kit/projects/forkgram-classic/check_convention.py --repo .
-.claude/skills/classic-issue/SKILL.md:3: description: Resolve a Forkgram Classic GitHub issue end-to-end — understand it, implement the classic-restoration fix, build the F-Droid debug APK, install + verify on the USB-con
-.claude/skills/classic-issue/SKILL.md:6: # Forkgram Classic — resolve one issue (fix → verify on device → commit)
-.claude/skills/classic-issue/SKILL.md:8: Forkgram Classic is a Telegram fork whose job is to **undo the modern (12.x "iOS redesign") UI
+.claude/skills/classic-issue/SKILL.md:3: description: Resolve a گپرام GitHub issue end-to-end — understand it, implement the classic-restoration fix, build the F-Droid debug APK, install + verify on the USB-con
+.claude/skills/classic-issue/SKILL.md:6: # گپرام — resolve one issue (fix → verify on device → commit)
+.claude/skills/classic-issue/SKILL.md:8: گپرام is a Telegram fork whose job is to **undo the modern (12.x "iOS redesign") UI
 .claude/skills/classic-issue/SKILL.md:9: and restore the classic pre‑12.0 look**, shipped only via F‑Droid as `org.forkgram.classic`.
 .claude/skills/classic-issue/SKILL.md:10: Issues live on GitHub at `forkgram/forkgram-classic` and are referenced as `#N` in commits.
 .claude/skills/classic-issue/SKILL.md:19: cd /home/h/src/forkgram-classic
@@ -15173,7 +15173,7 @@ TMessagesProj_App/build.gradle:260: applicationId "org.forkgram.classic.test"
 classic/fdroiddata/org.forkgram.classic.yml:13: SourceCode: https://github.com/forkgram/forkgram-classic
 classic/fdroiddata/org.forkgram.classic.yml:14: IssueTracker: https://github.com/forkgram/forkgram-classic/issues
 classic/fdroiddata/org.forkgram.classic.yml:15: Changelog: https://github.com/forkgram/forkgram-classic/releases
-classic/fdroiddata/org.forkgram.classic.yml:17: AutoName: Forkgram Classic
+classic/fdroiddata/org.forkgram.classic.yml:17: AutoName: گپرام
 classic/fdroiddata/org.forkgram.classic.yml:20: Repo: https://github.com/forkgram/forkgram-classic.git
 TMessagesProj/src/main/java/org/telegram/ui/HiddenAccountsActivity.java:27: import org.telegram.messenger.forkgram.HiddenAccountHelper;
 TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:188: import org.telegram.messenger.forkgram.ExtractMediaFromPreview;
@@ -15242,7 +15242,7 @@ TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:35456: } else if (
 TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:36257: // forkgram-classic: upstream sig added `int scheduledRepeatPeriod` after scheduleDate.
 TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:36382: SendMessagesHelper.prepareSendingVideo(getAccountInstance(), photoEntry.path, videoEditedInfo, photoEntry.coverPath, photoEntry.coverPhoto, dialog_id, editingMessageObject, getThre
 TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:36385: SendMessagesHelper.prepareSendingPhoto(getAccountInstance(), photoEntry.imagePath, photoEntry.thumbPath, null, dialog_id, editingMessageObject, getThreadMessage(), null, replyingQu
-TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:36387: SendMessagesHelper.prepareSendingPhoto(getAccountInstance(), photoEntry.path, photoEntry.thumbPath, null, dialog_id, editingMessageObject, getThreadMessage(), null, replyingQuote, 
+TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:36387: SendMessagesHelper.prepareSendingPhoto(getAccountInstance(), photoEntry.path, photoEntry.thumbPath, null, dialog_id, editingMessageObject, getThreadMessage(), null, replyingQuote,
 TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:36392: SendMessagesHelper.prepareSendingVideo(getAccountInstance(), photoEntry.path, videoEditedInfo, photoEntry.coverPath, photoEntry.coverPhoto, dialog_id, replyingMessageObject, getThr
 TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:36395: SendMessagesHelper.prepareSendingPhoto(getAccountInstance(), photoEntry.imagePath, photoEntry.thumbPath, null, dialog_id, replyingMessageObject, getThreadMessage(), null, replyingQ
 TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java:36397: SendMessagesHelper.prepareSendingPhoto(getAccountInstance(), photoEntry.path, photoEntry.thumbPath, null, dialog_id, replyingMessageObject, getThreadMessage(), null, replyingQuote,
@@ -15285,9 +15285,9 @@ TMessagesProj/src/main/java/org/telegram/ui/ForkSettingsActivity.java:53: import
 TMessagesProj/src/main/java/org/telegram/ui/ForkSettingsActivity.java:123: // forkgram-classic: ids classic adds on its own live at 900+, out of the way of
 TMessagesProj/src/main/java/org/telegram/ui/ForkSettingsActivity.java:315: String label = org.telegram.messenger.forkgram.ForkOfflineTranscribe.selectedProviderLabel();
 TMessagesProj/src/main/java/org/telegram/ui/ForkSettingsActivity.java:319: if (org.telegram.messenger.forkgram.ForkOfflineTranscribe.isEnabled()) {
-TMessagesProj/src/main/java/org/telegram/ui/ForkSettingsActivity.java:594: items.add(UItem.asSettingsCell(ID_CUSTOM_TITLE, LocaleController.getString(R.string.EditAdminRank), prefs().getString("forkCustomTitle", "Forkgram Classic")));
+TMessagesProj/src/main/java/org/telegram/ui/ForkSettingsActivity.java:594: items.add(UItem.asSettingsCell(ID_CUSTOM_TITLE, LocaleController.getString(R.string.EditAdminRank), prefs().getString("forkCustomTitle", "گپرام")));
 TMessagesProj/src/main/java/org/telegram/ui/ForkSettingsActivity.java:760: // forkgram-classic: no update-check-interval row — F-Droid is the only update channel.
-TMessagesProj/src/main/java/org/telegram/ui/ForkSettingsActivity.java:1253: final String defaultValue = "Forkgram Classic";
+TMessagesProj/src/main/java/org/telegram/ui/ForkSettingsActivity.java:1253: final String defaultValue = "گپرام";
 TMessagesProj/src/main/java/org/telegram/ui/ForkSettingsActivity.java:1254: org.telegram.messenger.forkgram.ForkDialogs.createFieldAlert(
 TMessagesProj/src/main/java/org/telegram/ui/ForkSettingsActivity.java:1283: org.telegram.messenger.forkgram.ForkDialogs.createFieldAlert(
 TMessagesProj/src/main/java/org/telegram/ui/ForkSettingsActivity.java:1636: java.util.List<org.telegram.messenger.forkgram.TranscriberProvider> providers =
@@ -15329,8 +15329,8 @@ TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java:17103: // [clas
 TMessagesProj/src/main/java/org/telegram/ui/DrawerItemsActivity.java:11: import org.telegram.messenger.forkgram.DrawerItemsHelper;
 TMessagesProj/src/main/java/org/telegram/ui/LinkReplacementsActivity.kt:20: import org.telegram.messenger.forkgram.LinkReplacements
 TMessagesProj/src/main/java/org/telegram/ui/NotificationsSettingsActivity.java:57: import org.telegram.messenger.forkgram.ForkDialogs;
-TMessagesProj/src/main/java/org/telegram/ui/NotificationsSettingsActivity.java:920: txt = "You never received notifications with UnifiedPush since Forkgram Classic was started.";
-TMessagesProj/src/main/java/org/telegram/ui/NotificationsSettingsActivity.java:923: "You received %d notifications since Forkgram Classic was started.",
+TMessagesProj/src/main/java/org/telegram/ui/NotificationsSettingsActivity.java:920: txt = "You never received notifications with UnifiedPush since گپرام was started.";
+TMessagesProj/src/main/java/org/telegram/ui/NotificationsSettingsActivity.java:923: "You received %d notifications since گپرام was started.",
 TMessagesProj/src/main/java/org/telegram/ui/SessionBottomSheet.java:344: } else if (session.app_name.contains("Forkgram")) {
 TMessagesProj/src/main/java/org/telegram/ui/FormattingMenuActivity.java:22: import org.telegram.messenger.forkgram.FormattingMenu;
 TMessagesProj/src/main/java/org/telegram/ui/PhotoViewer.java:194: import org.telegram.messenger.forkgram.ForkOfflineTranscribe;
@@ -15343,7 +15343,7 @@ TMessagesProj/src/main/java/org/telegram/ui/ProxyListActivity.java:611: org.tele
 TMessagesProj/src/main/java/org/telegram/ui/QuickAttachSettingsActivity.java:11: import org.telegram.messenger.forkgram.QuickAttachConfig;
 TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java:112: import org.telegram.messenger.forkgram.FolderIcons;
 TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java:134: import org.telegram.messenger.forkgram.HiddenAccountHelper;
-TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java:3780: actionBar.setTitle(MessagesController.getGlobalMainSettings().getString("forkCustomTitle", "Forkgram Classic"));
+TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java:3780: actionBar.setTitle(MessagesController.getGlobalMainSettings().getString("forkCustomTitle", "گپرام"));
 TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java:7667: // allowed from anywhere. See https://github.com/forkgram/forkgram-classic/issues/1
 TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java:12733: // forkgram-classic: re-resolve the solid background on theme change. The panel
 TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java:14411: // "Show/Hide bottom tabs" toggle moved to Forkgram Settings ("Show bottom tabs",
@@ -15367,9 +15367,9 @@ TMessagesProj/src/main/java/org/telegram/ui/SettingsActivity.java:96: import org
 TMessagesProj/src/main/java/org/telegram/ui/SettingsActivity.java:175: // forkgram-classic: ProfileActivity.SearchAdapter is non-static in the
 TMessagesProj/src/main/java/org/telegram/ui/SettingsActivity.java:376: // forkgram-classic: use stub adapter; see SearchAdapterStub above.
 TMessagesProj/src/main/java/org/telegram/ui/WebPublishSettingsActivity.java:19: import org.telegram.messenger.forkgram.WebPublishConfig;
-TMessagesProj/src/main/java/org/telegram/messenger/NotificationsService.java:89: Log.d("Forkgram Classic", "Failed to move push service to foreground");
+TMessagesProj/src/main/java/org/telegram/messenger/NotificationsService.java:89: Log.d("گپرام", "Failed to move push service to foreground");
 TMessagesProj/src/main/java/org/telegram/messenger/NotificationsService.java:115: explainIntent.setData(Uri.parse("https://github.com/forkgram/TelegramAndroid"));
-TMessagesProj/src/main/java/org/telegram/messenger/NotificationsService.java:118: Log.d("Forkgram Classic", "Failed to set intent");
+TMessagesProj/src/main/java/org/telegram/messenger/NotificationsService.java:118: Log.d("گپرام", "Failed to set intent");
 TMessagesProj/src/main/java/org/telegram/messenger/MessagesController.java:6453: org.telegram.messenger.forkgram.VoiceTimecodes.onMessageSent(currentAccount, (TLRPC.Message) args[2]);
 TMessagesProj/src/main/java/org/telegram/messenger/AndroidUtilities.java:5363: // forkgram-classic: 12.9 removed the scrim overlay constants and this 3-arg overload;
 TMessagesProj/src/main/java/org/telegram/messenger/AndroidUtilities.java:5407: // forkgram-classic: made public again for pinned UI files (ChatActivity,
@@ -15384,8 +15384,8 @@ TMessagesProj/src/main/java/org/telegram/messenger/MediaDataController.java:53: 
 TMessagesProj/src/main/java/org/telegram/messenger/MediaDataController.java:1852: // forkgram-classic: pinned ChatAttachAlert (12.1.1) calls the 1-arg form.
 TMessagesProj/src/main/java/org/telegram/messenger/ContactsController.java:35: import org.telegram.messenger.forkgram.HiddenAccountHelper;
 TMessagesProj/src/main/java/org/telegram/messenger/UserConfig.java:21: import org.telegram.messenger.forkgram.HiddenAccountHelper;
-TMessagesProj/src/main/java/org/telegram/messenger/ApplicationLoader.java:486: Log.d("Forkgram Classic", "UnifiedPush is active, skipping push service watchdog");
-TMessagesProj/src/main/java/org/telegram/messenger/ApplicationLoader.java:512: Log.d("Forkgram Classic", "Failed to set intent");
+TMessagesProj/src/main/java/org/telegram/messenger/ApplicationLoader.java:486: Log.d("گپرام", "UnifiedPush is active, skipping push service watchdog");
+TMessagesProj/src/main/java/org/telegram/messenger/ApplicationLoader.java:512: Log.d("گپرام", "Failed to set intent");
 TMessagesProj/src/main/java/org/telegram/ui/community/CommunitySheet.java:141: // forkgram-classic: this modern sheet sizes its list paddings from the global
 TMessagesProj/src/main/java/org/telegram/ui/community/CommunitySheet.java:994: requestsButtonsLayout = buttonsLayout; // forkgram-classic: re-margined on inset
 TMessagesProj/src/main/java/org/telegram/ui/community/CommunitySheet.java:1264: applyBottomInsets(); // forkgram-classic: classic leaves AndroidUtilities.navigationBarHeight at 0
@@ -15440,7 +15440,7 @@ TMessagesProj/src/main/java/org/telegram/ui/Components/TopicsTabsView.java:2239:
 TMessagesProj/src/main/java/org/telegram/ui/Components/SideMenultItemAnimator.java:628: // forkgram-classic: AndroidX RecyclerView 1.x exposed an abstract
 TMessagesProj/src/main/java/org/telegram/ui/Components/ChatAttachAlertLocationLayout.java:393: // forkgram-classic: 12.1.1 ChatAttachAlert constructed without the
 TMessagesProj/src/main/java/org/telegram/ui/Components/MessagePreviewView.java:1849: // forkgram-classic: pinned 12.1.1 ChatActivity constructs without the
-TMessagesProj/src/main/java/org/telegram/ui/Components/TranscribeButton.java:117: premium = parent.getMessageObject() != null && (UserConfig.getInstance(parent.getMessageObject().currentAccount).isPremium() || org.telegram.messenger.CloudflareSTT.isConfigured() 
+TMessagesProj/src/main/java/org/telegram/ui/Components/TranscribeButton.java:117: premium = parent.getMessageObject() != null && (UserConfig.getInstance(parent.getMessageObject().currentAccount).isPremium() || org.telegram.messenger.CloudflareSTT.isConfigured()
 TMessagesProj/src/main/java/org/telegram/ui/Components/TranscribeButton.java:648: private static HashMap<Integer, org.telegram.messenger.forkgram.TranscriptionCancellable> offlineTranscribeOperations;
 TMessagesProj/src/main/java/org/telegram/ui/Components/TranscribeButton.java:692: boolean offlineRetry = TextUtils.isEmpty(messageObject.messageOwner.voiceTranscription) && org.telegram.messenger.forkgram.ForkOfflineTranscribe.isActive();
 TMessagesProj/src/main/java/org/telegram/ui/Components/TranscribeButton.java:704: if (org.telegram.messenger.forkgram.ForkOfflineTranscribe.isActive()) {
@@ -15512,7 +15512,7 @@ TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.jav
 TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java:618: // forkgram-classic: 12.9 rich (article) editor — button, draft preview chip and state.
 TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java:633: // forkgram-classic: upstream DialogsActivity reaches in to tweak the
 TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java:636: // forkgram-classic: PeerStoriesView animates the send button container's
-TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java:2720: textFieldContainer.addView(aiButton, LayoutHelper.createFrame(48, 48, Gravity.TOP | Gravity.LEFT, 0, 1, 0, 0)); // forkgram-classic: moved to the left in 12.9 — the rich (article) 
+TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java:2720: textFieldContainer.addView(aiButton, LayoutHelper.createFrame(48, 48, Gravity.TOP | Gravity.LEFT, 0, 1, 0, 0)); // forkgram-classic: moved to the left in 12.9 — the rich (article)
 TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java:2727: if (richDraftActive) { // forkgram-classic: 12.9 rich articles — AI editor works on the draft article
 TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java:2782: // forkgram-classic: 12.9 rich (article) editor button — top-right of the text field,
 TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java:2800: // forkgram-classic: 12.9 rich articles — delete-draft button shown while the draft
@@ -15641,36 +15641,36 @@ TMessagesProj/src/main/java/org/telegram/messenger/forkgram/DrawerItemsHelper.ja
 TMessagesProj/src/main/java/org/telegram/messenger/forkgram/VoiceFileSize.kt:1: package org.telegram.messenger.forkgram
 TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AidlTranscriber.kt:1: package org.telegram.messenger.forkgram
 TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:1: package org.telegram.messenger.forkgram
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:26: private const val TITLE = "The latest Forkgram Classic version"
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:45: android.util.Log.i("Forkgram Classic", "Deleted saved APK: $lastApkPath")
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:50: android.util.Log.e("Forkgram Classic", "Error in clearCachedInstallers", e)
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:61: android.util.Log.e("Forkgram Classic", "Error saving APK path", e)
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:98: android.util.Log.e("Forkgram Classic", "Error in checkNewVersion", e)
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:119: android.util.Log.w("Forkgram Classic", "Failed to resolve update channel, falling back to GitHub")
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:126: android.util.Log.w("Forkgram Classic", "Update channel not found, falling back to GitHub")
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:140: android.util.Log.w("Forkgram Classic", "Failed to get channel history, falling back to GitHub")
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:147: android.util.Log.w("Forkgram Classic", "No messages in update channel, falling back to GitHub")
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:157: android.util.Log.w("Forkgram Classic", "Invalid update JSON format, falling back to GitHub")
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:177: android.util.Log.w("Forkgram Classic", "No version info found, falling back to GitHub")
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:184: android.util.Log.w("Forkgram Classic", "Invalid version format, falling back to GitHub")
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:193: android.util.Log.w("Forkgram Classic", "Invalid file info format, falling back to GitHub")
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:202: android.util.Log.w("Forkgram Classic", "Invalid message ID, falling back to GitHub")
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:222: android.util.Log.e("Forkgram Classic", "Error parsing update info from Telegram, falling back to GitHub", e)
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:243: android.util.Log.w("Forkgram Classic", "Failed to resolve files channel")
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:249: android.util.Log.w("Forkgram Classic", "Files channel not found")
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:262: android.util.Log.w("Forkgram Classic", "Failed to get file message")
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:270: android.util.Log.w("Forkgram Classic", "No document found in file message")
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:331: android.util.Log.w("Forkgram Classic", "Connection error.")
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:349: android.util.Log.w("Forkgram Classic", "No assets in release")
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:360: android.util.Log.w("Forkgram Classic", "No apk asset in release")
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:368: android.util.Log.w("Forkgram Classic", "Empty download URL")
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:392: android.util.Log.d("Forkgram Classic", "DownloadReceiver registered")
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:401: android.util.Log.d("Forkgram Classic", "Download started with ID: $downloadId")
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:407: android.util.Log.e("Forkgram Classic", "Error starting download", e)
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:414: android.util.Log.e("Forkgram Classic", "Error processing update check", e)
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:421: android.util.Log.e("Forkgram Classic", "Error in checkUpdateFromGitHub", e)
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:441: android.util.Log.w("Forkgram Classic", "HTTP error ${connection.responseCode}")
-TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:448: android.util.Log.e("Forkgram Classic", "Network error", e)
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:26: private const val TITLE = "The latest گپرام version"
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:45: android.util.Log.i("گپرام", "Deleted saved APK: $lastApkPath")
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:50: android.util.Log.e("گپرام", "Error in clearCachedInstallers", e)
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:61: android.util.Log.e("گپرام", "Error saving APK path", e)
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:98: android.util.Log.e("گپرام", "Error in checkNewVersion", e)
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:119: android.util.Log.w("گپرام", "Failed to resolve update channel, falling back to GitHub")
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:126: android.util.Log.w("گپرام", "Update channel not found, falling back to GitHub")
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:140: android.util.Log.w("گپرام", "Failed to get channel history, falling back to GitHub")
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:147: android.util.Log.w("گپرام", "No messages in update channel, falling back to GitHub")
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:157: android.util.Log.w("گپرام", "Invalid update JSON format, falling back to GitHub")
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:177: android.util.Log.w("گپرام", "No version info found, falling back to GitHub")
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:184: android.util.Log.w("گپرام", "Invalid version format, falling back to GitHub")
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:193: android.util.Log.w("گپرام", "Invalid file info format, falling back to GitHub")
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:202: android.util.Log.w("گپرام", "Invalid message ID, falling back to GitHub")
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:222: android.util.Log.e("گپرام", "Error parsing update info from Telegram, falling back to GitHub", e)
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:243: android.util.Log.w("گپرام", "Failed to resolve files channel")
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:249: android.util.Log.w("گپرام", "Files channel not found")
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:262: android.util.Log.w("گپرام", "Failed to get file message")
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:270: android.util.Log.w("گپرام", "No document found in file message")
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:331: android.util.Log.w("گپرام", "Connection error.")
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:349: android.util.Log.w("گپرام", "No assets in release")
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:360: android.util.Log.w("گپرام", "No apk asset in release")
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:368: android.util.Log.w("گپرام", "Empty download URL")
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:392: android.util.Log.d("گپرام", "DownloadReceiver registered")
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:401: android.util.Log.d("گپرام", "Download started with ID: $downloadId")
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:407: android.util.Log.e("گپرام", "Error starting download", e)
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:414: android.util.Log.e("گپرام", "Error processing update check", e)
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:421: android.util.Log.e("گپرام", "Error in checkUpdateFromGitHub", e)
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:441: android.util.Log.w("گپرام", "HTTP error ${connection.responseCode}")
+TMessagesProj/src/main/java/org/telegram/messenger/forkgram/AppUpdater.kt:448: android.util.Log.e("گپرام", "Network error", e)
 TMessagesProj/src/main/java/org/telegram/messenger/forkgram/HiddenAccountHelper.kt:1: package org.telegram.messenger.forkgram
 TMessagesProj/src/main/java/org/telegram/messenger/forkgram/Translate.kt:1: package org.telegram.messenger.forkgram
 TMessagesProj/src/main/java/org/telegram/messenger/forkgram/Api.kt:1: package org.telegram.messenger.forkgram
@@ -15684,68 +15684,68 @@ TMessagesProj/src/main/java/org/telegram/messenger/forkgram/WebPublish.kt:1: pac
 TMessagesProj/src/main/java/org/telegram/messenger/forkgram/WebPublish.kt:40: * - User-Agent: Forkgram/1.0 on every request
 TMessagesProj/src/main/java/org/telegram/messenger/forkgram/WebPublish.kt:133: const val USER_AGENT = "Forkgram/1.0"
 TMessagesProj/src/main/java/org/telegram/messenger/forkgram/WebPublish.kt:197: val boundary = "----Forkgram${UUID.randomUUID()}"
-metadata/ar/full_description.txt:1: Forkgram Classic هو نسخة معدّلة من Telegram لنظام Android بهدف واحد: الحفاظ على الواجهة الكلاسيكية، كما كانت قبل عصر «الزجاج السائل» (Liquid Glass).
+metadata/ar/full_description.txt:1: گپرام هو نسخة معدّلة من Telegram لنظام Android بهدف واحد: الحفاظ على الواجهة الكلاسيكية، كما كانت قبل عصر «الزجاج السائل» (Liquid Glass).
 metadata/ar/full_description.txt:3: يستند إلى Forkgram ويرث منه تحسيناته العملية التي تسهّل الاستخدام. بلا تتبّع ولا تحليلات ولا خوادم خارجية، فكل البيانات تذهب إلى خوادم Telegram الرسمية وحدها.
-metadata/pt-BR/full_description.txt:1: O Forkgram Classic é um fork do Telegram para Android com um único objetivo: preservar a interface clássica, aquela anterior à era do "Liquid Glass" (vidro líquido).
+metadata/pt-BR/full_description.txt:1: O گپرام é um fork do Telegram para Android com um único objetivo: preservar a interface clássica, aquela anterior à era do "Liquid Glass" (vidro líquido).
 metadata/pt-BR/full_description.txt:3: Ele é baseado no Forkgram e herda seus pequenos ajustes que facilitam o dia a dia. Sem telemetria, sem análise de dados e sem servidores de terceiros: todo o tráfego vai apenas par
-metadata/cs/full_description.txt:1: Forkgram Classic je fork Telegramu pro Android s jediným cílem: zachovat klasické rozhraní z doby před érou „Liquid Glass“ (tekuté sklo).
+metadata/cs/full_description.txt:1: گپرام je fork Telegramu pro Android s jediným cílem: zachovat klasické rozhraní z doby před érou „Liquid Glass“ (tekuté sklo).
 metadata/cs/full_description.txt:3: Vychází z Forkgramu a přebírá jeho drobná vylepšení pro pohodlnější používání. Žádná telemetrie, žádná analytika, žádné servery třetích stran – veškerý provoz směřuje pouze na ofic
-metadata/fa/full_description.txt:1: Forkgram Classic فورکی از Telegram برای اندروید است با یک هدف مشخص: زنده نگه داشتن رابط کاربری کلاسیک، همان دورانی پیش از «Liquid Glass» (شیشهٔ مایع).
+metadata/fa/full_description.txt:1: گپرام فورکی از Telegram برای اندروید است با یک هدف مشخص: زنده نگه داشتن رابط کاربری کلاسیک، همان دورانی پیش از «Liquid Glass» (شیشهٔ مایع).
 metadata/fa/full_description.txt:3: این برنامه بر پایهٔ Forkgram ساخته شده و بهبودهای کاربردی آن را نیز به ارث می‌برد؛ بدون هیچ ردیابی، بدون تحلیل آماری و بدون هیچ سرور واسطهٔ شخص ثالث — همهٔ ترافیک تنها به سرورهای ر
-metadata/da/full_description.txt:1: Forkgram Classic er en fork af Telegram til Android med ét eneste formål: at bevare den klassiske brugerflade, sådan som den så ud før "Liquid Glass"-æraen (flydende glas).
+metadata/da/full_description.txt:1: گپرام er en fork af Telegram til Android med ét eneste formål: at bevare den klassiske brugerflade, sådan som den så ud før "Liquid Glass"-æraen (flydende glas).
 metadata/da/full_description.txt:3: Appen bygger på Forkgram og arver dens små forbedringer til hverdagsbrug. Ingen telemetri, ingen analyse og ingen tredjepartsservere – al trafik går udelukkende til Telegrams offic
-metadata/hi/full_description.txt:1: Forkgram Classic, Android के लिए Telegram का एक फ़ोर्क है, जिसका एकमात्र मकसद है — क्लासिक इंटरफ़ेस को सहेजे रखना, यानी "Liquid Glass" (तरल काँच) दौर से पहले वाला रूप।
-metadata/hi/full_description.txt:3: यह Forkgram पर आधारित है और इसकी रोज़मर्रा को आसान बनाने वाली सहूलियतें भी इसमें शामिल हैं। इसमें न कोई टेलीमेट्री है, न कोई एनालिटिक्स और न ही कोई तीसरे-पक्ष का सर्वर — सारा डेटा 
-metadata/ro/full_description.txt:1: Forkgram Classic este un fork de Telegram pentru Android cu un singur scop: să păstreze interfața clasică, cea de dinaintea erei „Liquid Glass” (sticlă lichidă).
+metadata/hi/full_description.txt:1: گپرام, Android के लिए Telegram का एक फ़ोर्क है, जिसका एकमात्र मकसद है — क्लासिक इंटरफ़ेस को सहेजे रखना, यानी "Liquid Glass" (तरल काँच) दौर से पहले वाला रूप।
+metadata/hi/full_description.txt:3: यह Forkgram पर आधारित है और इसकी रोज़मर्रा को आसान बनाने वाली सहूलियतें भी इसमें शामिल हैं। इसमें न कोई टेलीमेट्री है, न कोई एनालिटिक्स और न ही कोई तीसरे-पक्ष का सर्वर — सारा डेटा
+metadata/ro/full_description.txt:1: گپرام este un fork de Telegram pentru Android cu un singur scop: să păstreze interfața clasică, cea de dinaintea erei „Liquid Glass” (sticlă lichidă).
 metadata/ro/full_description.txt:3: Se bazează pe Forkgram și moștenește îmbunătățirile sale care fac viața mai ușoară. Fără telemetrie, fără analiză a datelor și fără servere terțe: tot traficul merge exclusiv către
-metadata/es/full_description.txt:1: Forkgram Classic es un fork de Telegram para Android con un único objetivo: conservar la interfaz clásica, tal como era antes de la era «Liquid Glass».
+metadata/es/full_description.txt:1: گپرام es un fork de Telegram para Android con un único objetivo: conservar la interfaz clásica, tal como era antes de la era «Liquid Glass».
 metadata/es/full_description.txt:3: Está basado en Forkgram y hereda sus pequeñas mejoras de usabilidad. Sin telemetría, sin analíticas y sin servidores de terceros: todo el tráfico va únicamente a los servidores ofi
-metadata/de/full_description.txt:1: Forkgram Classic ist ein Fork von Telegram für Android mit einem einzigen Ziel: die klassische Oberfläche zu bewahren – so, wie sie vor der Ära des „flüssigen Glases“ (Liquid Glass
+metadata/de/full_description.txt:1: گپرام ist ein Fork von Telegram für Android mit einem einzigen Ziel: die klassische Oberfläche zu bewahren – so, wie sie vor der Ära des „flüssigen Glases“ (Liquid Glass
 metadata/de/full_description.txt:3: Es basiert auf Forkgram und übernimmt dessen praktische Verbesserungen. Ohne Telemetrie, ohne Analyse und ohne Server von Drittanbietern – der gesamte Datenverkehr läuft ausschließ
-metadata/ms/full_description.txt:1: Forkgram Classic ialah fork Telegram untuk Android dengan satu tujuan sahaja: mengekalkan antara muka klasik, iaitu seperti sebelum era "Liquid Glass" (kaca cair).
+metadata/ms/full_description.txt:1: گپرام ialah fork Telegram untuk Android dengan satu tujuan sahaja: mengekalkan antara muka klasik, iaitu seperti sebelum era "Liquid Glass" (kaca cair).
 metadata/ms/full_description.txt:3: Ia dibina berasaskan Forkgram dan mewarisi pelbagai penambahbaikan kecilnya. Tiada telemetri, tiada analitik dan tiada pelayan pihak ketiga — semua trafik hanya menuju ke pelayan r
-metadata/fi/full_description.txt:1: Forkgram Classic on Telegramin Android-forkki, jolla on yksi ainoa tarkoitus: säilyttää klassinen käyttöliittymä siltä ajalta ennen "Liquid Glass" (nestelasi) -aikakautta.
+metadata/fi/full_description.txt:1: گپرام on Telegramin Android-forkki, jolla on yksi ainoa tarkoitus: säilyttää klassinen käyttöliittymä siltä ajalta ennen "Liquid Glass" (nestelasi) -aikakautta.
 metadata/fi/full_description.txt:3: Se pohjautuu Forkgramiin ja perii sen arkikäyttöä helpottavat parannukset. Ei telemetriaa, ei analytiikkaa eikä kolmannen osapuolen palvelimia – kaikki liikenne kulkee vain Telegra
-metadata/th/full_description.txt:1: Forkgram Classic คือ Telegram ฉบับแยกสำหรับ Android ที่มีจุดมุ่งหมายเพียงอย่างเดียว นั่นคือการคงหน้าตาแบบคลาสสิกจากยุคก่อน "Liquid Glass" (ดีไซน์กระจกของเหลว) เอาไว้ให้เหมือนเดิม
+metadata/th/full_description.txt:1: گپرام คือ Telegram ฉบับแยกสำหรับ Android ที่มีจุดมุ่งหมายเพียงอย่างเดียว นั่นคือการคงหน้าตาแบบคลาสสิกจากยุคก่อน "Liquid Glass" (ดีไซน์กระจกของเหลว) เอาไว้ให้เหมือนเดิม
 metadata/th/full_description.txt:3: แอปนี้พัฒนาต่อยอดจาก Forkgram จึงได้รับลูกเล่นที่ช่วยให้ใช้งานสะดวกขึ้นมาด้วยทั้งหมด ไม่มีการเก็บข้อมูลการใช้งาน ไม่มีเครื่องมือวิเคราะห์ ไม่มีเซิร์ฟเวอร์ของบุคคลที่สาม ทุกการเชื่อ
-metadata/fr/full_description.txt:1: Forkgram Classic est un fork de Telegram pour Android animé par un seul objectif : préserver l'interface classique, celle d'avant l'ère du « Liquid Glass » (verre liquide).
+metadata/fr/full_description.txt:1: گپرام est un fork de Telegram pour Android animé par un seul objectif : préserver l'interface classique, celle d'avant l'ère du « Liquid Glass » (verre liquide).
 metadata/fr/full_description.txt:3: Il repose sur Forkgram, dont il hérite des améliorations pratiques du quotidien. Aucune télémétrie, aucune analyse, aucun serveur tiers : tout le trafic transite uniquement par les
-metadata/id/full_description.txt:1: Forkgram Classic adalah fork dari Telegram untuk Android dengan satu tujuan: mempertahankan antarmuka klasik, seperti sebelum era "Liquid Glass" (kaca cair).
+metadata/id/full_description.txt:1: گپرام adalah fork dari Telegram untuk Android dengan satu tujuan: mempertahankan antarmuka klasik, seperti sebelum era "Liquid Glass" (kaca cair).
 metadata/id/full_description.txt:3: Dibangun di atas Forkgram dan mewarisi berbagai penyempurnaan kecilnya. Tanpa telemetri, tanpa analitik, dan tanpa server pihak ketiga — semua lalu lintas hanya menuju server resmi
-metadata/sv/full_description.txt:1: Forkgram Classic är en fork av Telegram för Android med ett enda syfte: att bevara det klassiska gränssnittet, så som det såg ut före "Liquid Glass"-eran (flytande glas).
+metadata/sv/full_description.txt:1: گپرام är en fork av Telegram för Android med ett enda syfte: att bevara det klassiska gränssnittet, så som det såg ut före "Liquid Glass"-eran (flytande glas).
 metadata/sv/full_description.txt:3: Appen bygger på Forkgram och ärver dess små förbättringar för vardagsbruk. Ingen telemetri, ingen analys och inga servrar från tredje part – all trafik går uteslutande till Telegra
-metadata/nb/full_description.txt:1: Forkgram Classic er en fork av Telegram for Android med ett eneste formål: å bevare det klassiske grensesnittet, slik det så ut før «Liquid Glass»-tiden (flytende glass).
+metadata/nb/full_description.txt:1: گپرام er en fork av Telegram for Android med ett eneste formål: å bevare det klassiske grensesnittet, slik det så ut før «Liquid Glass»-tiden (flytende glass).
 metadata/nb/full_description.txt:3: Appen bygger på Forkgram og arver de små forbedringene som gjør hverdagen enklere. Ingen telemetri, ingen analyse og ingen tredjepartstjenester – all trafikk går utelukkende til Te
-metadata/zh-CN/full_description.txt:1: Forkgram Classic 是一款 Android 平台上的 Telegram 分支，只为一个目标而生：保留经典界面，也就是 “Liquid Glass”（液态玻璃）风格出现之前的样子。
+metadata/zh-CN/full_description.txt:1: گپرام 是一款 Android 平台上的 Telegram 分支，只为一个目标而生：保留经典界面，也就是 “Liquid Glass”（液态玻璃）风格出现之前的样子。
 metadata/zh-CN/full_description.txt:3: 它基于 Forkgram 构建，沿用了后者贴心实用的体验优化；不含任何遥测、不做数据分析、也不接入第三方服务器，所有流量只发往 Telegram 官方服务器。
-metadata/el/full_description.txt:1: Το Forkgram Classic είναι ένα fork του Telegram για Android με έναν και μόνο σκοπό: να διατηρήσει το κλασικό περιβάλλον, όπως ήταν πριν την εποχή του «Liquid Glass» (υγρού γυαλιού)
+metadata/el/full_description.txt:1: Το گپرام είναι ένα fork του Telegram για Android με έναν και μόνο σκοπό: να διατηρήσει το κλασικό περιβάλλον, όπως ήταν πριν την εποχή του «Liquid Glass» (υγρού γυαλιού)
 metadata/el/full_description.txt:3: Βασίζεται στο Forkgram και κληρονομεί τις πρακτικές του βελτιώσεις. Χωρίς τηλεμετρία, χωρίς αναλυτικά στοιχεία και χωρίς διακομιστές τρίτων — όλη η κίνηση πηγαίνει αποκλειστικά στο
-metadata/ko/full_description.txt:1: Forkgram Classic은 단 하나의 목적을 가진 Android용 Telegram 포크입니다. 바로 "리퀴드 글래스(Liquid Glass)" 이전 시대의 클래식한 인터페이스를 그대로 지켜내는 것입니다.
+metadata/ko/full_description.txt:1: گپرام은 단 하나의 목적을 가진 Android용 Telegram 포크입니다. 바로 "리퀴드 글래스(Liquid Glass)" 이전 시대의 클래식한 인터페이스를 그대로 지켜내는 것입니다.
 metadata/ko/full_description.txt:3: Forkgram을 기반으로 하여 편의성을 높여 주는 다양한 개선 사항을 그대로 이어받았습니다. 텔레메트리도, 분석 도구도, 외부 서버도 없으며 모든 트래픽은 오직 Telegram 공식 서버로만 전송됩니다.
-metadata/ru/full_description.txt:1: Forkgram Classic — это форк Telegram для Android с одной целью: сохранить классический интерфейс, каким он был до эпохи «жидкого стекла» (Liquid Glass).
+metadata/ru/full_description.txt:1: گپرام — это форк Telegram для Android с одной целью: сохранить классический интерфейс, каким он был до эпохи «жидкого стекла» (Liquid Glass).
 metadata/ru/full_description.txt:3: Основан на Forkgram и наследует его небольшие улучшения. Без телеметрии, аналитики и сторонних серверов — весь трафик идёт только на официальные серверы Telegram.
-metadata/uk/full_description.txt:1: Forkgram Classic — це форк Telegram для Android з єдиною метою: зберегти класичний інтерфейс, яким він був до епохи «рідкого скла» (Liquid Glass).
+metadata/uk/full_description.txt:1: گپرام — це форк Telegram для Android з єдиною метою: зберегти класичний інтерфейс, яким він був до епохи «рідкого скла» (Liquid Glass).
 metadata/uk/full_description.txt:3: Базується на Forkgram і успадковує його невеликі зручні вдосконалення. Без телеметрії, аналітики та сторонніх серверів — увесь трафік іде лише на офіційні сервери Telegram.
-metadata/pl/full_description.txt:1: Forkgram Classic to fork Telegrama na Androida o jednym, konkretnym celu: zachować klasyczny interfejs z czasów sprzed ery „Liquid Glass” (efekt płynnego szkła).
+metadata/pl/full_description.txt:1: گپرام to fork Telegrama na Androida o jednym, konkretnym celu: zachować klasyczny interfejs z czasów sprzed ery „Liquid Glass” (efekt płynnego szkła).
 metadata/pl/full_description.txt:3: Opiera się na Forkgram i przejmuje jego usprawnienia ułatwiające codzienne korzystanie. Bez telemetrii, bez analityki i bez serwerów firm trzecich — cały ruch trafia wyłącznie na o
-metadata/hu/full_description.txt:1: A Forkgram Classic a Telegram androidos forkja, egyetlen céllal: megőrizni a klasszikus kezelőfelületet – azt, amilyen a „Liquid Glass” (folyékony üveg) korszaka előtt volt.
+metadata/hu/full_description.txt:1: A گپرام a Telegram androidos forkja, egyetlen céllal: megőrizni a klasszikus kezelőfelületet – azt, amilyen a „Liquid Glass” (folyékony üveg) korszaka előtt volt.
 metadata/hu/full_description.txt:3: A Forkgram alapjaira épül, és örökli annak kényelmi finomításait. Nincs telemetria, nincs analitika és nincsenek külső szerverek – minden adatforgalom kizárólag a Telegram hivatalo
-metadata/tr/full_description.txt:1: Forkgram Classic, Android için bir Telegram çatalıdır ve tek bir amacı vardır: "Liquid Glass" (sıvı cam) öncesindeki klasik arayüzü yaşatmak.
+metadata/tr/full_description.txt:1: گپرام, Android için bir Telegram çatalıdır ve tek bir amacı vardır: "Liquid Glass" (sıvı cam) öncesindeki klasik arayüzü yaşatmak.
 metadata/tr/full_description.txt:3: Forkgram temel alınarak geliştirilmiştir ve onun kullanımı kolaylaştıran ince ayarlarını devralır; hiçbir telemetri, analitik ya da üçüncü taraf sunucusu yoktur. Tüm trafik yalnızc
-metadata/vi/full_description.txt:1: Forkgram Classic là một bản fork của Telegram dành cho Android, với mục đích duy nhất: giữ lại giao diện cổ điển — thời trước kỷ nguyên "Liquid Glass" (kính lỏng).
+metadata/vi/full_description.txt:1: گپرام là một bản fork của Telegram dành cho Android, với mục đích duy nhất: giữ lại giao diện cổ điển — thời trước kỷ nguyên "Liquid Glass" (kính lỏng).
 metadata/vi/full_description.txt:3: Ứng dụng dựa trên Forkgram và kế thừa các tinh chỉnh tiện ích của bản gốc. Không thu thập dữ liệu, không phân tích hành vi, không có máy chủ bên thứ ba — toàn bộ lưu lượng chỉ đi đ
-metadata/en-US/title.txt:1: Forkgram Classic
-metadata/en-US/full_description.txt:1: Forkgram Classic is a fork of Telegram for Android with a single purpose: to preserve the classic interface — the era before "Liquid Glass".
+metadata/en-US/title.txt:1: گپرام
+metadata/en-US/full_description.txt:1: گپرام is a fork of Telegram for Android with a single purpose: to preserve the classic interface — the era before "Liquid Glass".
 metadata/en-US/full_description.txt:3: It is based on Forkgram and inherits its quality-of-life tweaks, with no telemetry, no analytics and no third-party endpoints — all traffic goes only to Telegram's official servers
-metadata/nl/full_description.txt:1: Forkgram Classic is een fork van Telegram voor Android met één doel: het behouden van de klassieke interface, zoals die was vóór het tijdperk van "Liquid Glass" (vloeibaar glas).
+metadata/nl/full_description.txt:1: گپرام is een fork van Telegram voor Android met één doel: het behouden van de klassieke interface, zoals die was vóór het tijdperk van "Liquid Glass" (vloeibaar glas).
 metadata/nl/full_description.txt:3: De app is gebaseerd op Forkgram en neemt de kleine verbeteringen voor dagelijks gebruik over. Geen telemetrie, geen analyse en geen servers van derden: al het verkeer gaat uitsluit
-metadata/it/full_description.txt:1: Forkgram Classic è un fork di Telegram per Android con un unico scopo: preservare l'interfaccia classica, quella precedente all'era del "Liquid Glass" (vetro liquido).
+metadata/it/full_description.txt:1: گپرام è un fork di Telegram per Android con un unico scopo: preservare l'interfaccia classica, quella precedente all'era del "Liquid Glass" (vetro liquido).
 metadata/it/full_description.txt:3: Si basa su Forkgram e ne eredita le piccole migliorie pensate per l'uso quotidiano. Niente telemetria, niente analisi dei dati e nessun server di terze parti: tutto il traffico pas
-metadata/zh-TW/full_description.txt:1: Forkgram Classic 是一款 Android 版 Telegram 的分支，宗旨只有一個：保留「Liquid Glass」（液態玻璃）時代之前的經典介面。
+metadata/zh-TW/full_description.txt:1: گپرام 是一款 Android 版 Telegram 的分支，宗旨只有一個：保留「Liquid Glass」（液態玻璃）時代之前的經典介面。
 metadata/zh-TW/full_description.txt:3: 它以 Forkgram 為基礎，承襲了各項提升使用體驗的貼心改良。沒有遙測、沒有數據分析，也不連向任何第三方伺服器，所有連線一律只通往 Telegram 官方伺服器。
-metadata/he/full_description.txt:1: ‏Forkgram Classic הוא פיצול של Telegram עבור Android עם מטרה אחת: לשמר את הממשק הקלאסי, כפי שהיה בתקופה שלפני עידן ה־"Liquid Glass" (זכוכית נוזלית).
+metadata/he/full_description.txt:1: ‏گپرام הוא פיצול של Telegram עבור Android עם מטרה אחת: לשמר את הממשק הקלאסי, כפי שהיה בתקופה שלפני עידן ה־"Liquid Glass" (זכוכית נוזלית).
 metadata/he/full_description.txt:3: הוא מבוסס על Forkgram ויורש ממנו את שיפורי הנוחות שלו, ללא איסוף נתונים, ללא אנליטיקה וללא שרתי צד שלישי — כל התעבורה נשלחת אך ורק לשרתים הרשמיים של Telegram.
-metadata/ja/full_description.txt:1: Forkgram Classic は、ただ一つの目的を持つ Android 向けの Telegram フォークです。それは「Liquid Glass（リキッドグラス）」以前の、あのクラシックなインターフェースをそのまま守り続けること。
+metadata/ja/full_description.txt:1: گپرام は、ただ一つの目的を持つ Android 向けの Telegram フォークです。それは「Liquid Glass（リキッドグラス）」以前の、あのクラシックなインターフェースをそのまま守り続けること。
 metadata/ja/full_description.txt:3: Forkgram をベースにしており、その使い勝手を高める数々の改良もそのまま受け継いでいます。テレメトリも、解析ツールも、サードパーティのサーバーも一切なし。すべての通信は Telegram の公式サーバーにのみ送信されます。
 
 POSSIBLE IMAGE ASSETS

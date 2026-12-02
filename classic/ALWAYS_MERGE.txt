@@ -1,4 +1,4 @@
-# Forkgram Classic — ALWAYS_MERGE list.
+# گپرام — ALWAYS_MERGE list.
 #
 # Paths here are taken from upstream wholesale on every version bump.
 # Categories: TL schema, controllers, native code, build files, assets.

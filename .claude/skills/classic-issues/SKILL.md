@@ -1,9 +1,9 @@
 ---
 name: classic-issues
-description: Batch-resolve the open Forkgram Classic GitHub issues — fetch the open issues, build a worklist (skipping ones already fixed or non-actionable), and dispatch ONE agent per pending issue (sequentially) to fix → verify on the adb device → local temporary commit. Use when the user wants to work through / triage / "разобрать" / clear the open issues, or run an unattended issue-clearing sweep.
+description: Batch-resolve the open گپرام GitHub issues — fetch the open issues, build a worklist (skipping ones already fixed or non-actionable), and dispatch ONE agent per pending issue (sequentially) to fix → verify on the adb device → local temporary commit. Use when the user wants to work through / triage / "разобрать" / clear the open issues, or run an unattended issue-clearing sweep.
 ---
 
-# Forkgram Classic — sweep the open issues (one agent per issue)
+# گپرام — sweep the open issues (one agent per issue)
 
 This is the **orchestrator** over `/classic-issue` (singular): it turns the open GitHub issues into a
 worklist and dispatches a focused agent for each. You (the main loop) keep the list, sequence the agents,
@@ -45,7 +45,7 @@ sweep, proceed straight to the pending ones; otherwise let them prune the list f
 For each pending issue `#N` (lowest number first), fetch its body once and spawn a general-purpose agent;
 **wait for it to return before starting the next.** Suggested prompt:
 
-> Resolve Forkgram Classic GitHub issue **#N**: "<title>".
+> Resolve گپرام GitHub issue **#N**: "<title>".
 > Issue body / screenshot notes: <paste `gh issue view N` output>.
 > Work on branch `classic` in `/home/h/src/forkgram-classic`. **Read `.claude/skills/classic-issue/SKILL.md`
 > and follow it exactly** — understand the issue, implement the surgical classic revert (diff against tag

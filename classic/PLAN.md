@@ -1,4 +1,4 @@
-# Forkgram Classic — plan for preserving the old design
+# گپرام — plan for preserving the old design
 
 Strategy for keeping the pre-`12.2.0` Telegram UI while still tracking upstream.
 Companions: `BASELINE.txt`, `DESIGN_FROZEN.txt`, `ALWAYS_MERGE.txt`,

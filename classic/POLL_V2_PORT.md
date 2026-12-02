@@ -1,7 +1,7 @@
 # Poll v2 — porting log
 
 > **Shipped on `classic-wip` 2026-05-27**, branch tip `fc5e14ba6`. The first task in
-> Forkgram Classic whose goal was porting a new upstream feature **into** the classic UI
+> گپرام whose goal was porting a new upstream feature **into** the classic UI
 > rather than preserving the old design — classic preservation policy was relaxed for this
 > file pair only.
 

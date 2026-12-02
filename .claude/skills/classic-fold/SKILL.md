@@ -3,7 +3,7 @@ name: classic-fold
 description: Fold the accumulated temporary feature commits into the single umbrella [classic] commit, re-creating the release commit ("Updated version to <name>.") at HEAD, so the classic branch is back to its canonical two-commit shape (umbrella + release). Use when the user asks to fold / squash / tidy / reorganize the classic commits, or to prepare for a release.
 ---
 
-# Forkgram Classic — fold everything into the single [classic] commit
+# گپرام — fold everything into the single [classic] commit
 
 The `classic` branch is **exactly two commits** above the modern base:
 

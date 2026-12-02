@@ -591,7 +591,7 @@ public class ForkSettingsActivity extends BaseFragment {
             hiddenDrawerItems == 0
                 ? LocaleController.getString(R.string.ForkDrawerItemsAllShown)
                 : LocaleController.formatString(R.string.ForkDrawerItemsHidden, hiddenDrawerItems)));
-        items.add(UItem.asSettingsCell(ID_CUSTOM_TITLE, LocaleController.getString(R.string.EditAdminRank), prefs().getString("forkCustomTitle", "Forkgram Classic")));
+        items.add(UItem.asSettingsCell(ID_CUSTOM_TITLE, LocaleController.getString(R.string.EditAdminRank), prefs().getString("forkCustomTitle", "گپرام")));
         items.add(UItem.asShadow(null));
 
         items.add(UItem.asHeader(LocaleController.getString(R.string.AvatarShape)));
@@ -1250,7 +1250,7 @@ public class ForkSettingsActivity extends BaseFragment {
     }
 
     private void showCustomTitleDialog(View view) {
-        final String defaultValue = "Forkgram Classic";
+        final String defaultValue = "گپرام";
         org.telegram.messenger.forkgram.ForkDialogs.createFieldAlert(
             getContext(),
             LocaleController.getString(R.string.EditAdminRank),

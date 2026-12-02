@@ -391,7 +391,7 @@ public class CreateBotAlert {
                                     ),
                                     () -> {
                                         sheet.dismiss();
-                                        Browser.openUrl(context, "https://gapira.ir/BotFather?start=deletebot");
+                                        Browser.openUrl(context, "https://Gapram.ir/BotFather?start=deletebot");
                                     },
                                     resourcesProvider
                                 )

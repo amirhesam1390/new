@@ -181,7 +181,7 @@ first try. Base delta 65 files / ~3.2k lines, zero jni churn.
   `UItem`/`UniversalAdapter` with `ID_*` constants, `highlight()` and a settings-search index). A
   textual merge is meaningless: took the new screen and re-applied classic's edits semantically —
   the #61 "Show bottom tabs" toggle as `ID_SHOW_BOTTOM_TABS` over the same
-  `UserConfig.mainTabsHiddenFork`, the dropped update-check-interval row, and the "Forkgram Classic"
+  `UserConfig.mainTabsHiddenFork`, the dropped update-check-interval row, and the "گپرام"
   default custom title. Design-safe: the new screen builds a plain `UniversalRecyclerView` with no
   `setSections(...)`, so no rounded-card insets (cf. #13).
 - **CI** `fd.yml` / `tandroid.yml`: modify/delete → stay deleted.
@@ -633,7 +633,7 @@ is meaningless).
   Keeping a fix's classic delta to a *comment* is what made last bump's trap a no-op this time.
 - **`strings.xml` ×4 (values, ru, es, pt-rBR)** — adjacent-insertion conflicts. Keep the base's new
   feature strings, keep classic's `AppName*`; the base rebranded its own to "Fork Client", which
-  classic overrides to "Forkgram Classic".
+  classic overrides to "گپرام".
 - **`.github/workflows/tandroid.yml`** — modify/delete; the deletion stands.
 
 ### Native — a full cold rebuild, and a new host dependency

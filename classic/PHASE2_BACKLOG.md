@@ -1,4 +1,4 @@
-# Forkgram Classic — Phase 2 backlog: un-ported Forkgram UI features
+# گپرام — Phase 2 backlog: un-ported Forkgram UI features
 
 > Generated 2026-05-31. Living document — update the status column as features land.
 

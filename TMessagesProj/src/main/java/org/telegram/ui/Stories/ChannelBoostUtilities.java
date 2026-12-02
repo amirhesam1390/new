@@ -11,9 +11,9 @@ public class ChannelBoostUtilities {
         TLRPC.Chat chat = MessagesController.getInstance(currentAccount).getChat(-dialogId);
         String username = ChatObject.getPublicUsername(chat);
         if (!TextUtils.isEmpty(username)) {
-            return "https://gapira.ir/boost/" + ChatObject.getPublicUsername(chat);
+            return "https://Gapram.ir/boost/" + ChatObject.getPublicUsername(chat);
         } else {
-            return "https://gapira.ir/boost/?c=" + -dialogId;
+            return "https://Gapram.ir/boost/?c=" + -dialogId;
         }
     }
 }

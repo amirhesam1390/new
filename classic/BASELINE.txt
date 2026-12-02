@@ -1,4 +1,4 @@
-# Forkgram Classic — baseline commit for the design pin.
+# گپرام — baseline commit for the design pin.
 #
 # This is the upstream Telegram-Android version we treat as the source of
 # truth for design-frozen files (UI, action bar, drawer, emoji panel,

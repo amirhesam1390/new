@@ -1,9 +1,9 @@
 ---
 name: classic-release
-description: Cut a new Forkgram Classic release — replace the "Updated version to <name>." release commit with a fresh one carrying the new version, force-push the classic branch, create the version tag, and push it (which triggers the automatic F-Droid build/publish). Use when the user asks to release / ship / cut a new version / "сделай релиз" of forkgram-classic.
+description: Cut a new گپرام release — replace the "Updated version to <name>." release commit with a fresh one carrying the new version, force-push the classic branch, create the version tag, and push it (which triggers the automatic F-Droid build/publish). Use when the user asks to release / ship / cut a new version / "сделай релиз" of forkgram-classic.
 ---
 
-# Forkgram Classic — release
+# گپرام — release
 
 This repo is **exactly 2 commits** above the modern base: the single
 `[classic] Added classic design preservation to Forkgram.` umbrella commit, and `Updated version to <APP_VERSION_NAME>.` at

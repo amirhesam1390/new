@@ -1,11 +1,11 @@
 ---
 name: classic-issue
-description: Resolve a Forkgram Classic GitHub issue end-to-end — understand it, implement the classic-restoration fix, build the F-Droid debug APK, install + verify on the USB-connected device via adb, and make a local temporary commit. Use when the user asks to fix / work on / "сделай" / "поработай над" an issue (by number, or "the next open one") of forkgram-classic.
+description: Resolve a گپرام GitHub issue end-to-end — understand it, implement the classic-restoration fix, build the F-Droid debug APK, install + verify on the USB-connected device via adb, and make a local temporary commit. Use when the user asks to fix / work on / "сделай" / "поработай над" an issue (by number, or "the next open one") of forkgram-classic.
 ---
 
-# Forkgram Classic — resolve one issue (fix → verify on device → commit)
+# گپرام — resolve one issue (fix → verify on device → commit)
 
-Forkgram Classic is a Telegram fork whose job is to **undo the modern (12.x "iOS redesign") UI
+گپرام is a Telegram fork whose job is to **undo the modern (12.x "iOS redesign") UI
 and restore the classic pre‑12.0 look**, shipped only via F‑Droid as `org.forkgram.classic`.
 Issues live on GitHub at `forkgram/forkgram-classic` and are referenced as `#N` in commits.
 This skill does **one** issue per run (fix → device‑verify → local commit). Loop it for several.

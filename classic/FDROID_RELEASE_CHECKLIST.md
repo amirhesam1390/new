@@ -1,7 +1,7 @@
-# F-Droid release checklist — Forkgram Classic
+# F-Droid release checklist — گپرام
 
-> **Deployment model (2026-05-28).** Forkgram Classic is a **separate app** —
-> `applicationId = org.forkgram.classic`, display name "Forkgram Classic" — installed
+> **Deployment model (2026-05-28).** گپرام is a **separate app** —
+> `applicationId = org.forkgram.classic`, display name "گپرام" — installed
 > **alongside** regular Forkgram, not replacing it, and published to the official F-Droid
 > repo as a **new package** with its own fdroiddata recipe. Not an in-place update of
 > `org.forkgram.messenger`.
@@ -37,7 +37,7 @@
   prebuild): `subdir: TMessagesProj_App`, gradle `afatFd_v7a`/`afatFd_v8a`, 10-step prebuild,
   `commit: 12.7.3.0`. Auto-update on (`UpdateCheckMode: Tags`, `VercodeOperation: 100*%c+{7,8}`);
   F-Droid-signed, not reproducible (no dev-side signing).
-- Submitted as **MR !39243** ("New App: Forkgram Classic"), CI passed, author info added on
+- Submitted as **MR !39243** ("New App: گپرام"), CI passed, author info added on
   maintainer request, **merged 2026-05-28**.
 
 ## After a release

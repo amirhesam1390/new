@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Categorize the diff between two git refs into three buckets using the
-# Forkgram Classic boundary files (classic/DESIGN_FROZEN.txt and
+# گپرام boundary files (classic/DESIGN_FROZEN.txt and
 # classic/ALWAYS_MERGE.txt).
 #
 # Usage:

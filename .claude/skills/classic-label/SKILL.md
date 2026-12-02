@@ -1,9 +1,9 @@
 ---
 name: classic-label
-description: Label open Forkgram Classic GitHub issues with the release version that ships their fix (e.g. "12.7.9"). Use after a release, for retro audits ("which release fixed #N?"), or to move/correct version labels. Args; "<version> <N> [<N>...]" applies one version to given issues; no args = full reconcile of all open issues against release tags.
+description: Label open گپرام GitHub issues with the release version that ships their fix (e.g. "12.7.9"). Use after a release, for retro audits ("which release fixed #N?"), or to move/correct version labels. Args; "<version> <N> [<N>...]" applies one version to given issues; no args = full reconcile of all open issues against release tags.
 ---
 
-# Forkgram Classic — version-label released issues
+# گپرام — version-label released issues
 
 Open issues whose fix has shipped get a **version label** = bare release name (e.g. `12.7.9`),
 so the reporter knows which F-Droid build to verify. The issue **stays open** — the reporter

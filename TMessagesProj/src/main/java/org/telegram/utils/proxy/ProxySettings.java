@@ -103,14 +103,14 @@ public final class ProxySettings {
         StringBuilder url;
         switch (type) {
             case MTPROTO:
-                url = new StringBuilder("https://gapira.ir/proxy?");
+                url = new StringBuilder("https://Gapram.ir/proxy?");
                 break;
             case WEB:
-                url = new StringBuilder("https://gapira.ir/webproxy?");
+                url = new StringBuilder("https://Gapram.ir/webproxy?");
                 break;
             case SOCKS5:
             default:
-                url = new StringBuilder("https://gapira.ir/socks?");
+                url = new StringBuilder("https://Gapram.ir/socks?");
                 break;
         }
 
@@ -235,7 +235,7 @@ public final class ProxySettings {
                 }
 
                 host = host.toLowerCase();
-                if (!host.equals("gapira.ir") && !host.equals("gapira.ir") && !host.equals("telegram.dog")) {
+                if (!host.equals("Gapram.ir") && !host.equals("Gapram.ir") && !host.equals("telegram.dog")) {
                     return null;
                 }
 

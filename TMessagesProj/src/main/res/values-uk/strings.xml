@@ -6,11 +6,11 @@
     <string name="ForkSettingsLockCodesDoNotMatch">Коди не збігаються. Введіть новий код.</string>
     <string name="ForkSettingsLockConfirmCodeInfo">Введіть код ще раз для підтвердження.</string>
     <string name="ForkSettingsLockConfirmCurrentCodeInfo">Введіть поточний код, щоб змінити або видалити його.</string>
-    <string name="ForkSettingsLockInfo">Окремий 4-значний код для входу в налаштування клієнта Fork. Код захищає лише цей екран налаштувань: очищення даних застосунку або встановлення іншої збірки прибирає його.</string>
+    <string name="ForkSettingsLockInfo">Окремий 4-значний код для входу в налаштування Gapram. Код захищає лише цей екран налаштувань: очищення даних застосунку або встановлення іншої збірки прибирає його.</string>
     <string name="ForkSettingsLockRemoveCode">Видалити код</string>
-    <string name="ForkSettingsLockRemoveCodeConfirm">Налаштування клієнта Fork відкриватимуться без коду.</string>
+    <string name="ForkSettingsLockRemoveCodeConfirm">Налаштування Gapram відкриватимуться без коду.</string>
     <string name="ForkSettingsLockSetCode">Встановити код</string>
-    <string name="ForkSettingsLockUnlockInfo">Введіть код, щоб відкрити налаштування клієнта Fork.</string>
+    <string name="ForkSettingsLockUnlockInfo">Введіть код, щоб відкрити налаштування Gapram.</string>
     <string name="DeleteFromDevice">Видалити з пристрою</string>
     <string name="DeleteFromDeviceDone">Файл видалено з пристрою</string>
     <string name="DeleteFromDeviceMessage">Цей файл буде назавжди видалено з вашого пристрою.</string>
@@ -66,7 +66,7 @@
     <string name="QRLoginStep3">Наведіть телефон на цей екран, щоб підтвердити вхід</string>
     <string name="QRLoginSubtitle">Відкрийте Telegram на іншому пристрої та відскануйте цей QR-код, щоб увійти в акаунт.</string>
     <string name="QRLoginTitle">Вхід за QR-кодом</string>
-    <string name="AppNameFdroid">گپیرا</string>
+    <string name="AppNameFdroid">گپرام</string>
     <string name="GoToTags">Чати GoTo: %1$s</string>
     <string name="GoToNotFound">Чат GoTo не знайдено для #%1$s (%2$s)</string>
     <string name="GoToAmbiguous">Тег #%1$s відповідає кільком чатам: %2$s</string>
@@ -172,7 +172,7 @@
     <string name="formatterDay12HSec">h:mm:ss a</string>
     <string name="CopyWithoutProtocol">Копіювати без протоколу</string>
     <!--fork settings view-->
-    <string name="ForkSettingsTitle">Налаштування Gapira</string>
+    <string name="ForkSettingsTitle">Налаштування Gapram</string>
     <string name="ForkCheckUpdate">Перевірити оновлення</string>
     <string name="SquareAvatars">Квадратні аватари</string>
     <string name="AvatarShape">Форма аватара</string>
@@ -270,7 +270,7 @@
     <string name="LinkReplacedOnPaste">Посилання замінено</string>
 
     <string name="AppName">Gapram</string>
-    <string name="AppNameBeta">گپیرا</string>
+    <string name="AppNameBeta">گپرام</string>
     <string name="LanguageName">Українська</string>
     <string name="English">Англійська</string>
     <string name="LanguageNameInEnglish">Ukrainian</string>
