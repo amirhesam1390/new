@@ -66,7 +66,7 @@ public class MainTabsLayout extends AnimatedLinearLayout {
         }
 
         final int maxTotalWidthForTabs = width - getPaddingLeft() - getPaddingRight();
-        final int minTotalWidthForTabs = Math.min(dp(320), maxTotalWidthForTabs);
+        final int minTotalWidthForTabs = maxTotalWidthForTabs;
 
         int chosenPass = PASS_TEXT_SIZES_DP.length - 1;
         float lastMeasuredTextSize = -1;
@@ -142,7 +142,7 @@ public class MainTabsLayout extends AnimatedLinearLayout {
             tabsLeftPos[a] = l;
             l += tabsWidth[a];
         }
-        setMeasuredDimension(l + getPaddingLeft() + getPaddingRight(), height);
+        setMeasuredDimension(width, height);
         for (int a = 0, N = getChildCount(); a < N; a++) {
             final View child = getChildAt(a);
             child.measure(

@@ -1,0 +1,53 @@
+GAPRAM SAFE REBRAND REPORT
+Project: /opt/new
+Files changed: 10
+Forkgram text replacements: 0
+
+CHANGED FILES:
+TMessagesProj/src/main/res/values-nl/strings.xml
+TMessagesProj/src/main/res/values-de/strings.xml
+TMessagesProj/src/main/res/values-uk/strings.xml
+TMessagesProj/src/main/res/values-ko/strings.xml
+TMessagesProj/src/main/res/values/strings.xml
+TMessagesProj/src/main/res/values-pt-rBR/strings.xml
+TMessagesProj/src/main/res/values-it/strings.xml
+TMessagesProj/src/main/res/values-ar/strings.xml
+TMessagesProj/src/main/res/values-es/strings.xml
+TMessagesProj/src/main/res/values-ru/strings.xml
+
+SKIPPED FILES:
+None
+
+==========================================
+FINAL GIT STATUS
+==========================================
+ M TMessagesProj/src/main/AndroidManifest.xml
+ M TMessagesProj/src/main/res/values-ar/strings.xml
+ M TMessagesProj/src/main/res/values-de/strings.xml
+ M TMessagesProj/src/main/res/values-es/strings.xml
+ M TMessagesProj/src/main/res/values-it/strings.xml
+ M TMessagesProj/src/main/res/values-ko/strings.xml
+ M TMessagesProj/src/main/res/values-nl/strings.xml
+ M TMessagesProj/src/main/res/values-pt-rBR/strings.xml
+ M TMessagesProj/src/main/res/values-ru/strings.xml
+ M TMessagesProj/src/main/res/values-uk/strings.xml
+ M TMessagesProj/src/main/res/values/strings.xml
+?? GAPRAM_REBRAND_REPORT_20261202_220521.txt
+?? GAPRAM_REPORT_20261202_214229.txt
+?? TMessagesProj/src/main/res/drawable/ic_gapram_launcher.xml
+?? TMessagesProj_AppStandalone/src/main/res/drawable/ic_gapram_launcher.xml
+
+==========================================
+CHANGED TRACKED FILES
+==========================================
+TMessagesProj/src/main/AndroidManifest.xml
+TMessagesProj/src/main/res/values-ar/strings.xml
+TMessagesProj/src/main/res/values-de/strings.xml
+TMessagesProj/src/main/res/values-es/strings.xml
+TMessagesProj/src/main/res/values-it/strings.xml
+TMessagesProj/src/main/res/values-ko/strings.xml
+TMessagesProj/src/main/res/values-nl/strings.xml
+TMessagesProj/src/main/res/values-pt-rBR/strings.xml
+TMessagesProj/src/main/res/values-ru/strings.xml
+TMessagesProj/src/main/res/values-uk/strings.xml
+TMessagesProj/src/main/res/values/strings.xml

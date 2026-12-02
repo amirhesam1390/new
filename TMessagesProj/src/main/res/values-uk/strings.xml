@@ -269,7 +269,7 @@
     <string name="LinkReplacementInvalid">Неправильний вираз</string>
     <string name="LinkReplacedOnPaste">Посилання замінено</string>
 
-    <string name="AppName">گپیرا</string>
+    <string name="AppName">Gapram</string>
     <string name="AppNameBeta">گپیرا</string>
     <string name="LanguageName">Українська</string>
     <string name="English">Англійська</string>
@@ -482,7 +482,7 @@
     <string name="CheckYourNewEmailSubtitle">Введіть код, який ми щойно надіслали на вашу нову е-пошту %1$s.</string>
     <string name="LoginOrSingInWithGoogle">або</string>
     <!--Intro view-->
-    <string name="Page1Title">Telegram</string>
+    <string name="Page1Title">Gapram</string>
     <string name="Page2Title">Швидкий</string>
     <string name="Page3Title">Безплатний</string>
     <string name="Page4Title">Захищений</string>
